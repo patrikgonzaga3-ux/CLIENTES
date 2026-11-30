@@ -9,7 +9,7 @@
 
 Nada de senha, token ou dado de cliente aqui.
 
-Última atualização: 24/11/2026.
+Última atualização: 30/11/2026.
 
 ---
 
@@ -139,6 +139,12 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
 **Painel publica sozinho:** todo push na main do CLIENTES gera deploy na Vercel ("Ptk midias") em ~1 min.
 
 ## 7. Pendências (na ordem)
+000000. **(30/11) Teste PTK - 25/11 (Corpo Diva) analisado; falta decidir o próximo passo (Patrik):**
+   (a) quebra por posicionamento e público no Meta (não feita: o CPM de R$ 187 a R$ 207 é o ponto a explicar);
+   (b) conferir se a página/quiz perde gente entre o clique e o carregamento (44 cliques, 29 páginas carregadas);
+   (c) se relançar: concentrar a verba nos criativos 03 e 04 e na capa p1, com volume para pelo menos 30 cliques por criativo;
+   (d) a venda de 24/11 no painel (R$ 47, cartão, utm_campaign e sck aleatórios) parece o teste de exemplo da Greenn: ainda **não**
+   foi marcada como teste em `pl_emails_teste`. Conferir antes de contar como venda real.
 00000. **(24/11) Checkout CORPO DE DIVA (206594/offer/Zq5HyF, R$ 47, 12x R$ 4,83) NO AR** nos quizzes Corpo Diva e /desafio7/
    (PR #2 mesclado, commit 740a69d). Junto foram: copy do Corpo Diva pelo Hard Copy (HC-05: prova "mais de 5 mil alunas",
    CONFIRMADO pelo Patrik; objeção; "Parece a mesma pessoa?"; ponte; bônus especial Cintura Ativa; filtro), capa 3 com promessa direta
@@ -246,6 +252,21 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
    Rastreio LIGADO (03/11): aba **Quiz Diva** em https://painel.michelesalla.com.br/painel/quiz (telas 01–22 = blocos; quiz-p1..p5 = páginas).
 
 ## 8. Diário
+- **30/11 · Análise do teste PTK - 25/11 - ABO TESTE DE CRIATIVO (Corpo Diva)** (campanha 120252843348870047, PAUSADA; só os
+  criativos 01 a 05 gastaram, 06 a 10 ficaram em R$ 0). Dados do Meta (25 a 30/11) e do painel, sem mexer em nada:
+  - Total: R$ 326,02, 44 cliques no link, 29 páginas carregadas, 3 inícios de checkout, 1 compra (R$ 47, líquido R$ 43,65) = R$ 326 por
+    compra (teto do funil 3x em R$ 47: cerca de R$ 21). A compra veio do CRIATIVO 01 pela capa corpodiva-p1i; painel e Meta batem.
+  - Por criativo (gasto, cliques, custo por clique): 03 (R$ 68,90, 12, R$ 5,74), 04 (R$ 61,97, 11, R$ 5,63), 05 (R$ 67,09, 8, R$ 8,39),
+    01 (R$ 61,66, 7, R$ 8,81), 02 (R$ 66,40, 6, R$ 11,07). CPM de R$ 187 a R$ 207; teto de clique do funil, cerca de R$ 1,88.
+  - Amostra pequena (6 a 12 cliques por criativo): a única compra não prova que o 01 é o melhor; o sinal mais firme é o custo por clique.
+  - Painel (visitas desde 25/11): 1 a 4 visitas por combinação de capa e criativo; p1 ficou 60 a 200 s ativo e rolou 50 a 75%;
+    saídas em menos de 5 s aparecem mais nas capas p2 e p3.
+  - Vendas Greenn no painel: 24/11 parece teste de exemplo da Greenn; 26/11 (R$ 47, PIX) veio sem UTM nem sck, ou seja, de fora do anúncio.
+  - Não analisado: posicionamento, público e velocidade da página.
+- **30/11 · Painel da Michele: aba "Links Corpo Diva"** (`/painel/links`, pedido do Patrik: "preciso que no painel esteja os links das
+  páginas dela" e "separa só do corpo diva"). Lista escrita à mão em `GRUPOS` (`app/painel/links/page.tsx`): link do sorteio, as 6
+  versões (?p=1..3 e ?v=i|o) e o checkout CORPO DE DIVA (só consulta). PR #5 mesclado (bb9e3b2), deploy da Vercel OK. Links montados a
+  partir deste arquivo e do `vercel.json`; não abri cada um nem entrei logada para ver a aba.
 - **24/11 · Checkout CORPO DE DIVA em tudo:** mesmo preço e garantia de 7 dias do E1YMM7, outro produto (206594, "CORPO DE DIVA — 30 DIAS").
   Nenhuma campanha ativa na conta 1619523595475963 no dia da troca. FAQ do Corpo Diva: "O acesso chega por e-mail com o nome CORPO DE DIVA";
   rodapé sem "conteúdo do Desafio 7 em 7". Patrik confirmou que a área de membros tem o mesmo material do Desafio.
