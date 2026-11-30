@@ -17,6 +17,7 @@ const ABAS: [key: string, label: string, href: string][] = [
   ['quiz', 'Quiz Diva', '/painel/quiz'],
   ['pilates', 'Quiz Pilates', '/painel/pilates'],
   ['corpodiva', 'Quiz Corpo Diva', '/painel/corpodiva'],
+  ['links', 'Links das páginas', '/painel/links'],
   ['recuperar', 'Recuperar vendas', '/painel/recuperar'],
   ['ajustes', 'Ajustes', '/painel/ajustes'],
   ['acessos', 'Acessos', '/painel/acessos'],
