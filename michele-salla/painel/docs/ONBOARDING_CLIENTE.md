@@ -160,6 +160,5 @@ Não mexa em checkout, preço ou campanha do cliente sem o meu OK.
   de quiz (`ehQuiz`) o painel de comportamento fala em quiz, tela e promessa (não página/bloco), mostra no topo o quadro
   **Qual promessa vende mais (P1 a P5)** (visitas, cliques, pedidos, vendas, venda por visita e % das vendas) e sobe a
   **Tela por tela** logo abaixo do gargalo; tira o tile Rolagem do quiz. Arquivo: `app/painel/_ui/comportamento-ui.tsx`. Levar ao modelo.
-- 30/11/2026 (Michele Salla, pedido do Patrik: "preciso que no painel esteja os links das páginas dela"): nova aba **Links das páginas**
-  (`/painel/links`) com os endereços dos quizzes (Corpo Diva com ?p e ?v, Diva, Pilates), páginas de vendas, checkout e
-  ferramentas. Lista escrita à mão em `GRUPOS`. Arquivos: `app/painel/links/page.tsx`, `app/painel/_shell.tsx` (menu). Levar ao modelo.
+- 30/11/2026 (Michele Salla, pedido do Patrik: "preciso que no painel esteja os links das páginas dela"): nova aba **Links Corpo Diva**
+  (`/painel/links`) só com os endereços do Quiz Corpo Diva (sorteio, ?p e ?v) e o checkout dele. Lista escrita à mão em `GRUPOS`. Arquivos: `app/painel/links/page.tsx`, `app/painel/_shell.tsx` (menu). Levar ao modelo.
