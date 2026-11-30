@@ -168,6 +168,7 @@ const adFoto = (n, w, h) => ({ src: AD + 'ad-' + n + '.webp', alt: 'Antes e depo
 const adNovo = (n, w, h) => ({ src: AD + 'ad-n' + n + '.webp', alt: 'Antes e depois de aluna da Michele', w, h })
 const QUIZ = {
   slug: 'corpodiva-p', // painel: corpodiva-p1i, -p1o, -p2i, -p2o (aba Corpo Diva)
+  sorteio: ['1', '2'], // 30/11 (Patrik: "deixa ativado só a p1 e a p2"): o link sem ?p= sorteia só as capas 1 e 2. A capa 3 abre só com ?p=3. Para voltar, apague esta linha.
   mostraPct: true,
   subNaCapa: true, // o subtítulo é metade da promessa ("até 18 kg nos próximos 30 dias")
   vsl: {
