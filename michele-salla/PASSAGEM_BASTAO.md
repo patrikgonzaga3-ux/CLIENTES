@@ -139,6 +139,10 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
 **Painel publica sozinho:** todo push na main do CLIENTES gera deploy na Vercel ("Ptk midias") em ~1 min.
 
 ## 7. Pendências (na ordem)
+00000000. **(02/12 tarde) Decisões do Patrik para o Quiz Cinturão:** (a) qual capa testar contra a atual (C, B ou D); (b) se monto a variante "promessa 1 completa"
+   (capa + tela 6 + prova + canetinha + oferta com número) em teste 50/50 (slug `cinturao-p1o` × `cinturao-p2o`); (c) garantia: fica em 7 dias?; (d) estrelas:
+   manter com "5 mil alunas" ou existe nota real?; (e) **capa igual à da Millena**: quer o visual escuro em pôster? Então preciso de arte (foto de academia da Michele
+   ou pôster) e de 5 fotos de alunas autorizadas para os avatares; (f) a Michele mandar uma história real de aluna e depoimentos.
 0000000. **(02/12) Quiz Cinturão:** (a) Michele revisar os 2 textos de perfil novos; (b) decidir a tela de contato (onde guardar, privacidade); (c) quando
    o Patrik quiser anunciar, montar a campanha no padrão e mostrar a estrutura para o OK (nada foi criado); (d) comparar com o Quiz Corpo Diva no painel
    depois de ter volume (30 cliques por criativo).
@@ -255,6 +259,17 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
    Rastreio LIGADO (03/11): aba **Quiz Diva** em https://painel.michelesalla.com.br/painel/quiz (telas 01–22 = blocos; quiz-p1..p5 = páginas).
 
 ## 8. Diário
+- **02/12 (tarde) · Capa nova do Quiz Cinturão, relatório e análise do Hard Copy** (PR #10, commit 9bfad28):
+  - **Capa com foto, benefícios e estrelas** no ar (`QUIZ.capa.banner` no `quiz/motor.js`, só liga no Cinturão): foto da Michele em cartão roxo ao lado de 3
+    benefícios, 5 estrelas com "Mais de 5 mil alunas já treinaram com a Michele" (número confirmado; **não é nota de avaliação**) e botão. Sem avatares de alunas
+    (faltam fotos autorizadas). **Ainda não é igual à da Millena**: a dela é fundo preto, pôster único com o nome do produto e "+77.814 avaliações" com 5 rostos;
+    a nossa segue o visual claro e roxo da Michele. O Patrik pediu "igual"; falta ele dizer se quer o visual escuro e em pôster (precisa de arte nova e de fotos de alunas).
+  - **Relatório das 20 telas até o checkout + análise pelo Hard Copy** entregues no chat (arquivo no scratchpad da sessão, não versionado). Conclusão: a oferta já
+    segue quase toda a página-modelo HC-05; o fraco são as telas 1 a 7 (sem número, prazo, quebra de crença, inimigo em comum; o mecanismo só entra na oferta).
+    Propostas só com texto já aprovado: capas **C** (recomendada: "o problema não é você" + 18 kg em 30 dias), **B** (5 mil alunas + 18 kg) e **D** (abdominal nenhum);
+    mecanismo na tela 6; prova "Parece a mesma pessoa?"; pergunta da canetinha de volta; oferta na versão com número (promessa 1 + VSL OFERTA 1 v2).
+    **Nada disso foi aplicado.** Teste sempre 50/50, uma mudança por vez (lição do 21D, 25/11).
+  - **Regra de trabalho (Patrik, 02/12): sempre que ele pedir para "ver" algo, mandar IMAGEM** (captura em celular 390 × 844), não só texto.
 - **02/12 · Quiz Cinturão NO AR** (Patrik: "Usa o Corpo Diva e pode implementar o quiz"; PR #8, commit ecf19b7): `https://quiz.michelesalla.com.br/cinturao/`.
   Estrutura copiada de um quiz de referência de outro nicho (só a ordem e a lógica; textos, fotos e identidade são da Michele): 20 telas, uma
   ramificação (tela 5, "como a barriga fica ao longo do dia" → resultado em 3 versões que voltam à mesma pergunta), oferta do Protocolo Corpo Diva
