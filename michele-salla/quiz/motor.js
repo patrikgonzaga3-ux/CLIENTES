@@ -389,6 +389,20 @@ function desenha() {
       ${C.selos && C.selos.length ? `<div class="selos-capa">${C.selos.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
       <div class="cartao capa2-idade">${capaIdade(QUIZ.idadeNaCapa)}${C.final ? `<p class="capa2-final">${esc(C.final)}</p>` : ''}</div>
       <p class="miudo">${esc(QUIZ.assinatura || 'Por Michele Salla, educadora física')}</p></section>`
+  } else if (t.tipo === 'capa' && QUIZ.capa && QUIZ.capa.banner) {
+    // 02/12 · Capa com foto e benefícios lado a lado, faixa de estrelas e botão (pedido do Patrik: "igual a da Millena, com foto, estrelas").
+    // Só liga com QUIZ.capa.banner; os outros quizzes seguem na capa de antes. Estrelas e avatares só com dado real (ver QUIZ.capa.banner.estrelas).
+    const p = PROMESSAS[P], B = QUIZ.capa.banner
+    h += `<section class="capa capa-banner" style="display:grid;gap:14px">
+      <span class="etiqueta">${esc(p.etiqueta)}</span>
+      <h1>${pend(p.titulo)}</h1>
+      <p class="sub">${txt(p.sub)}</p>
+      <div class="banner">${img(QUIZ.capa, 'class="banner-foto" fetchpriority="high"')}
+        <ul class="banner-lista">${B.beneficios.map(x => `<li><span aria-hidden="true">${x[0]}</span><b>${txt(x[1])}</b></li>`).join('')}</ul></div>
+      ${B.estrelas ? `<div class="estrelas"><span class="est" role="img" aria-label="5 estrelas">★★★★★</span><b>${txt(B.estrelas)}</b></div>` : ''}
+      <button class="botao" onclick="vai()">${esc(p.botao)} →</button>
+      ${B.tempo ? `<p class="miudo centro">${esc(B.tempo)}</p>` : ''}
+      <p class="miudo">${esc(QUIZ.assinatura || 'Por Michele Salla, educadora física')}</p></section>`
   } else if (t.tipo === 'capa') {
     const p = PROMESSAS[P]
     h += `<section class="capa${QUIZ.idadeNaCapa ? ' com-idade' : ''}" style="display:grid;gap:16px">
