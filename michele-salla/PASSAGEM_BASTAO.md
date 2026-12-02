@@ -9,7 +9,7 @@
 
 Nada de senha, token ou dado de cliente aqui.
 
-Última atualização: 30/11/2026.
+Última atualização: 02/12/2026.
 
 ---
 
@@ -139,6 +139,9 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
 **Painel publica sozinho:** todo push na main do CLIENTES gera deploy na Vercel ("Ptk midias") em ~1 min.
 
 ## 7. Pendências (na ordem)
+0000000. **(02/12) Quiz Cinturão:** (a) Michele revisar os 2 textos de perfil novos; (b) decidir a tela de contato (onde guardar, privacidade); (c) quando
+   o Patrik quiser anunciar, montar a campanha no padrão e mostrar a estrutura para o OK (nada foi criado); (d) comparar com o Quiz Corpo Diva no painel
+   depois de ter volume (30 cliques por criativo).
 000000. **(30/11) Teste PTK - 25/11 (Corpo Diva) analisado; falta decidir o próximo passo (Patrik):**
    (a) quebra por posicionamento e público no Meta (não feita: o CPM de R$ 187 a R$ 207 é o ponto a explicar);
    (b) conferir se a página/quiz perde gente entre o clique e o carregamento (44 cliques, 29 páginas carregadas);
@@ -252,6 +255,15 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
    Rastreio LIGADO (03/11): aba **Quiz Diva** em https://painel.michelesalla.com.br/painel/quiz (telas 01–22 = blocos; quiz-p1..p5 = páginas).
 
 ## 8. Diário
+- **02/12 · Quiz Cinturão NO AR** (Patrik: "Usa o Corpo Diva e pode implementar o quiz"; PR #8, commit ecf19b7): `https://quiz.michelesalla.com.br/cinturao/`.
+  Estrutura copiada de um quiz de referência de outro nicho (só a ordem e a lógica; textos, fotos e identidade são da Michele): 20 telas, uma
+  ramificação (tela 5, "como a barriga fica ao longo do dia" → resultado em 3 versões que voltam à mesma pergunta), oferta do Protocolo Corpo Diva
+  (a mesma v4 aprovada, R$ 47, checkout 206594, garantia de 7 dias, VSL OFERTA 2 v2). Pasta `michele-salla/quiz-cinturao/`; novo tipo de tela `ramo`
+  no `quiz/motor.js` (aditivo); rewrites no `vercel.json`; aba **Quiz Cinturão** no painel (slug `cinturao-p2o`). Testado nos 3 caminhos no celular
+  (local e no ar), sem erro; o link de compra sai com `sck=cinturao-p2o`. **Não está ligado a nenhum anúncio.** Deixei de fora a tela de contato
+  (nome e WhatsApp): precisa de destino para guardar o dado e texto de privacidade; entrou só a tela de nome, que fica no aparelho.
+  Os textos dos perfis "a barriga que não baixa" e "a barriga sem firmeza" são meus, a partir de frases já aprovadas: a Michele precisa revisar.
+  Estudo e roteiro do quiz de referência (relatório tela a tela, fluxo, campanhas da Millena que usam o quiz de referência) foram entregues no chat.
 - **30/11 · Análise do teste PTK - 25/11 - ABO TESTE DE CRIATIVO (Corpo Diva)** (campanha 120252843348870047, PAUSADA; só os
   criativos 01 a 05 gastaram, 06 a 10 ficaram em R$ 0). Dados do Meta (25 a 30/11) e do painel, sem mexer em nada:
   - Total: R$ 326,02, 44 cliques no link, 29 páginas carregadas, 3 inícios de checkout, 1 compra (R$ 47, líquido R$ 43,65) = R$ 326 por
