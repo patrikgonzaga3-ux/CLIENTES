@@ -118,18 +118,17 @@ export const CLIENTE = {
       botoes: {},
     },
     {
-      // Quiz Cinturão (02/12): quiz.michelesalla.com.br/cinturao/. Mesmo produto do Quiz Corpo Diva (checkout 206594), formato novo de 20 telas com uma
-      // única ramificação (tela 5 → resultado em 3 versões). Página única do painel: cinturao-p2o (promessa 2 + VSL na oferta). O sck do checkout é o mesmo.
+      // Quiz Cinturão (02/12): quiz.michelesalla.com.br/cinturao/. Mesmo produto do Quiz Corpo Diva (checkout 206594), clone do layout do quiz de referência (18 telas, 3 caminhos de biotipo na tela 6). Página única do painel: cinturao-p2o (promessa 2 + VSL na oferta). O sck do checkout é o mesmo.
       id: 'cinturao',
       nome: 'Quiz Cinturão',
       dominio: 'quiz.michelesalla.com.br',
       outrosDominios: ['clientes-phi-six.vercel.app'],
       prefixo: 'cinturao',
       paginas: [['cinturao-p2o', 'P2 Barriga durinha · VSL na oferta']],
-      // telas 01 a 20 (michele-salla/quiz-cinturao/cinturao.js)
-      blocos: ['Capa', 'Idade', 'O que incomoda', 'Onde mudar primeiro', 'Barriga no dia', 'Perfil da barriga (resultado)', 'Prova (alunas)', 'Já tentou',
-        'Tempo por dia', 'Rotina', 'Sabotador', 'Fase', 'Corpo futuro', 'Prazo', 'Roupa', 'Compromisso', 'Medo', 'Nome', 'Analisando', 'Oferta (VSL + preço)'],
-      blocosOferta: [20],
+      // telas 01 a 18 (michele-salla/quiz-cinturao/index.html, clone do layout da referência de 02/12; o perfil de biotipo é a tela 6 nos 3 caminhos)
+      blocos: ['Capa', 'Idade', 'Espelho', 'Onde definir primeiro', 'Variação do peso', 'Biotipo (resultado)', 'Você não está sozinha', 'Novo estilo de vida',
+        'Tempo por dia', 'Alimentação', 'Abdominais', 'Intensidade', 'Corpo em 30 dias', 'Prazo do resultado', 'Roupa', 'Mulher poderosa', 'Pronta para o plano', 'Oferta (VSL + preço)'],
+      blocosOferta: [18],
       botoes: {},
     },
   ] as SiteCfg[],
