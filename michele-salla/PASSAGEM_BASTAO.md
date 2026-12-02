@@ -264,6 +264,9 @@ Os M da pasta "MICHELE LOW" são esses mesmos vídeos. Mapa conferido pelos quad
   (nome e WhatsApp): precisa de destino para guardar o dado e texto de privacidade; entrou só a tela de nome, que fica no aparelho.
   Os textos dos perfis "a barriga que não baixa" e "a barriga sem firmeza" são meus, a partir de frases já aprovadas: a Michele precisa revisar.
   Estudo e roteiro do quiz de referência (relatório tela a tela, fluxo, campanhas da Millena que usam o quiz de referência) foram entregues no chat.
+  **Observação (02/12, a pedido do Patrik):** o relatório tela a tela do Quiz Cinturão e a análise pelo Hard Copy (HC-03 a HC-05) para deixar a
+  promessa mais agressiva foram entregues no chat. **Nada foi alterado no quiz por causa disso: aguardando o OK do Patrik.** Lição do 21D (25/11): o modelo
+  Hard Copy não ganhou do anterior no teste 50/50 (2 × 4 vendas), então promessa mais forte entra como teste 50/50, uma mudança por vez, e o anúncio continua seguro.
 - **30/11 · Análise do teste PTK - 25/11 - ABO TESTE DE CRIATIVO (Corpo Diva)** (campanha 120252843348870047, PAUSADA; só os
   criativos 01 a 05 gastaram, 06 a 10 ficaram em R$ 0). Dados do Meta (25 a 30/11) e do painel, sem mexer em nada:
   - Total: R$ 326,02, 44 cliques no link, 29 páginas carregadas, 3 inícios de checkout, 1 compra (R$ 47, líquido R$ 43,65) = R$ 326 por
