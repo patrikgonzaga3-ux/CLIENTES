@@ -124,7 +124,7 @@ export const CLIENTE = {
       dominio: 'quiz.michelesalla.com.br',
       outrosDominios: ['clientes-phi-six.vercel.app'],
       prefixo: 'cinturao',
-      paginas: [['cinturao-p2o', 'P2 Barriga durinha · VSL na oferta']],
+      paginas: [['cinturao-p2o', 'Oferta R$ 47'], ['cinturao-p2o19', 'Oferta R$ 19,90'], ['cinturao-p2o27', 'Oferta R$ 27'], ['cinturao-p2o37', 'Oferta R$ 37']],
       // telas 01 a 18 (michele-salla/quiz-cinturao/index.html, clone do layout da referência de 02/12; o perfil de biotipo é a tela 6 nos 3 caminhos)
       blocos: ['Capa', 'Idade', 'Espelho', 'Onde definir primeiro', 'Variação do peso', 'Biotipo (resultado)', 'Você não está sozinha', 'Novo estilo de vida',
         'Tempo por dia', 'Alimentação', 'Abdominais', 'Intensidade', 'Corpo em 30 dias', 'Prazo do resultado', 'Roupa', 'Mulher poderosa', 'Pronta para o plano', 'Oferta (VSL + preço)'],

@@ -107,8 +107,24 @@ h1,h2{text-align:center}
 <div id="root"><div class="wrap"><header><button class="voltar" id="volta" aria-label="Voltar" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><img class="logo" src="img/logo.png" alt="Michele Salla"><span></span></header><div id="bar"></div><main id="app"></main></div></div>
 <script>
 /* ============ DADOS: palavras da referência; só a promessa e os fatos da Michele mudam ============ */
-const SLUG = 'cinturao-p2o'
-const CHECKOUT = 'https://payfast.greenn.com.br/206594/offer/Zq5HyF'
+/* Teste de oferta (02/12, pedido do Patrik): 4 preços, 25% cada. ?o=a|b|c|d fixa uma; sem ?o sorteia e guarda no aparelho.
+   O 12x é calculado pela mesma taxa da oferta de R$47 (3,39% ao mês): conferir no checkout. */
+const OFERTAS = {
+  a: { valor: '47', vista: '47', parcela: '4,83', url: 'https://payfast.greenn.com.br/206594/offer/Zq5HyF', slug: 'cinturao-p2o' },
+  b: { valor: '19.90', vista: '19,90', parcela: '2,05', url: 'https://payfast.greenn.com.br/206594/offer/gfCUxT', slug: 'cinturao-p2o19' },
+  c: { valor: '27', vista: '27', parcela: '2,77', url: 'https://payfast.greenn.com.br/206594/offer/ZzWJCv', slug: 'cinturao-p2o27' },
+  d: { valor: '37', vista: '37', parcela: '3,80', url: 'https://payfast.greenn.com.br/206594/offer/323JLL', slug: 'cinturao-p2o37' },
+}
+const OF = (() => {
+  const f = new URLSearchParams(location.search).get('o'); if (OFERTAS[f]) return OFERTAS[f]
+  const k = 'quiz_oferta_cinturao'
+  try { const s = localStorage.getItem(k); if (OFERTAS[s]) return OFERTAS[s] } catch (e) {}
+  const n = 'abcd'[Math.floor(Math.random() * 4)]
+  try { localStorage.setItem(k, n) } catch (e) {}
+  return OFERTAS[n]
+})()
+const SLUG = OF.slug
+const CHECKOUT = OF.url
 const VTURB = { conta: '9406f62d-bd68-44a6-971a-c0a91bdff3c8', player: '6aff43919dd4ab1ca5cc7b29' }
 const E = (t, e) => ({ t, e })
 const PAGS = {
@@ -165,12 +181,12 @@ fetch('https://agenciaptk.com.br/api/ptk/site?d=' + encodeURIComponent(location.
   if (!id || document.querySelector('script[src*="clarity.ms/tag/"]')) return
   const t = document.createElement('script'); t.async = true; t.src = 'https://www.clarity.ms/tag/' + id; document.head.appendChild(t)
 }).catch(() => {})
-marca('set', 'quiz', 'cinturao'); marca('set', 'promessa', 'p2'); marca('set', 'vsl', 'oferta')
+marca('set', 'quiz', 'cinturao'); marca('set', 'oferta', OF.valor); marca('set', 'promessa', 'p2'); marca('set', 'vsl', 'oferta')
 ;['utm_content', 'utm_campaign', 'utm_medium'].forEach(c => q.get(c) && marca('set', c, q.get(c).slice(0, 100)))
 let cliqueContado = false
 window.cliqueComprar = () => {
   marca('event', 'clique_comprar'); marca('upgrade', 'clique_comprar')
-  if (PIXEL_ATIVO && !cliqueContado && window.fbq) { cliqueContado = true; fbq('trackCustom', 'CliqueComprar', { value: '47', currency: 'BRL', content_name: 'Protocolo Corpo Diva' }) }
+  if (PIXEL_ATIVO && !cliqueContado && window.fbq) { cliqueContado = true; fbq('trackCustom', 'CliqueComprar', { value: OF.valor, currency: 'BRL', content_name: 'Protocolo Corpo Diva' }) }
 }
 /* ============ MOTOR ============ */
 const app = document.getElementById('app'), barra = document.getElementById('bar'), volta = document.getElementById('volta')
@@ -208,7 +224,7 @@ function ofertaHtml() {
   if (q.get('utm_term')) u.searchParams.set('src', q.get('utm_term'))
   u.searchParams.set('sck', SLUG)
   const compra = t => `<a class="btn" href="${u.toString()}" onclick="cliqueComprar()"><span class="pulso"></span><span class="tx">${t}</span></a>`
-  const preco = `<div class="preco">${SVG_OK}<div class="a"><b>VALIDO HOJE</b><s>(OU R$47 À VISTA)</s></div><div class="b"><small>Por apenas 12x de</small><strong>R$ 4,83</strong></div></div>`
+  const preco = `<div class="preco">${SVG_OK}<div class="a"><b>VALIDO HOJE</b><s>(OU R$${OF.vista} À VISTA)</s></div><div class="b"><small>Por apenas 12x de</small><strong>R$ ${OF.parcela}</strong></div></div>`
   const it = (t, x) => `<div class="it">${SVG_OK}<div><b>${t}</b>${x || ''}</div></div>`
   setTimeout(() => { const s = document.createElement('script'); s.async = true; s.src = `https://scripts.converteai.net/${VTURB.conta}/players/${VTURB.player}/v4/player.js`; document.head.appendChild(s) }, 0)
   return `<h2 class="o24">PARABÉNS O SEU DESAFIO ESTÁ PRONTO</h2>
