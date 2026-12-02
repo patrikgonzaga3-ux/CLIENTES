@@ -117,5 +117,20 @@ export const CLIENTE = {
       blocosOferta: [27],
       botoes: {},
     },
+    {
+      // Quiz Cinturão (02/12): quiz.michelesalla.com.br/cinturao/. Mesmo produto do Quiz Corpo Diva (checkout 206594), formato novo de 20 telas com uma
+      // única ramificação (tela 5 → resultado em 3 versões). Página única do painel: cinturao-p2o (promessa 2 + VSL na oferta). O sck do checkout é o mesmo.
+      id: 'cinturao',
+      nome: 'Quiz Cinturão',
+      dominio: 'quiz.michelesalla.com.br',
+      outrosDominios: ['clientes-phi-six.vercel.app'],
+      prefixo: 'cinturao',
+      paginas: [['cinturao-p2o', 'P2 Barriga durinha · VSL na oferta']],
+      // telas 01 a 20 (michele-salla/quiz-cinturao/cinturao.js)
+      blocos: ['Capa', 'Idade', 'O que incomoda', 'Onde mudar primeiro', 'Barriga no dia', 'Perfil da barriga (resultado)', 'Prova (alunas)', 'Já tentou',
+        'Tempo por dia', 'Rotina', 'Sabotador', 'Fase', 'Corpo futuro', 'Prazo', 'Roupa', 'Compromisso', 'Medo', 'Nome', 'Analisando', 'Oferta (VSL + preço)'],
+      blocosOferta: [20],
+      botoes: {},
+    },
   ] as SiteCfg[],
 }

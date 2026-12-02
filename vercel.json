@@ -51,6 +51,26 @@
       "destination": "/michele-salla/quiz-corpo-diva/:path*"
     },
     {
+      "source": "/cinturao/",
+      "has": [
+        {
+          "type": "host",
+          "value": "quiz.michelesalla.com.br"
+        }
+      ],
+      "destination": "/michele-salla/quiz-cinturao/"
+    },
+    {
+      "source": "/cinturao/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "quiz.michelesalla.com.br"
+        }
+      ],
+      "destination": "/michele-salla/quiz-cinturao/:path*"
+    },
+    {
       "source": "/desafio7/",
       "has": [
         {
