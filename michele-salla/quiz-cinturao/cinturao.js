@@ -15,7 +15,7 @@ const PROMESSAS = {
     etiqueta: 'Quiz gratuito',
     // Ladeira M03-02/03: a 1ª frase é premissa (sem promessa, sem imperativo, sem pergunta). Coerência com a oferta (M02-13): a oferta fala da barriga durinha e da calça de antes.
     titulo: 'Quem passou dos 35 e vê a barriga voltar, mesmo se cuidando, <mark>costuma ter algo em comum</mark>',
-    sub: 'Responda ao quiz da Michele Salla e descubra o seu perfil de barriga. Leva cerca de 3 minutos e não pede cadastro.',
+    sub: 'Responda ao quiz da Michele Salla e descubra o seu perfil de barriga.',
     botao: 'Começar o quiz',
   },
 }
@@ -148,7 +148,13 @@ const QUIZ = {
   },
   assinatura: 'Por Michele Salla, educadora física e especialista em emagrecimento comportamental',
   // sem logo na capa (o logo antigo do Desafio 7 em 7 promete "7cm em 7 dias" e não é deste produto)
-  capa: { src: IMG + 'michele-recorte.webp', alt: 'Michele Salla', w: 802, h: 1292 },
+  capa: { src: IMG + 'michele-recorte.webp', alt: 'Michele Salla', w: 802, h: 1292,
+    banner: {
+      beneficios: [['⏱️', 'Aulas de 15 minutos por dia, em casa'], ['📝', 'Teste rápido (3 minutos)'], ['✨', 'Resultado personalizado']],
+      // Estrelas com o número que já foi confirmado (5 mil alunas, Patrik 24/11). Não é nota de avaliação: se houver uma nota real (ex.: avaliações da plataforma), trocar o texto.
+      estrelas: 'Mais de 5 mil alunas já treinaram com a Michele',
+      tempo: 'Leva cerca de 3 minutos. Não pede cadastro.',
+    } },
   bio: [
     'Educadora Física desde 2005, especialista em emagrecimento comportamental, licenciada na técnica da Barriga Negativa e autora do livro Vida Diva (2025).',
     'Há mais de 20 anos eu ajudo mulheres a perderem a barriga sem viver de dietas: primeiro a mente, depois o corpo.',
