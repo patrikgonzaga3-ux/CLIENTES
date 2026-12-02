@@ -9,12 +9,262 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://painel.michelesalla.com.br">
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../quiz/estilo.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<style>
+/* Clone do layout do quiz de referência (Poppins, fundo preto, laranja #ca4b07, cartões #e6a079, botão 3D com pulso).
+   Só mudam a promessa e os fatos da Michele. */
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:#000;color:#fafafa;font-family:'Poppins',system-ui,sans-serif;font-size:16px;line-height:1.5}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+img{display:block;max-width:100%}
+#root{min-height:100dvh;padding:20px;display:flex;flex-direction:column;align-items:center}
+.wrap{width:100%;max-width:672px;display:flex;flex-direction:column}
+header{display:grid;grid-template-columns:32px 1fr 32px;align-items:center;margin-bottom:24px}
+.voltar{width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#6b7a99;border-radius:8px}
+.voltar[hidden]{visibility:hidden;display:flex}
+.logo{height:36px;width:100px;margin:0 auto;object-fit:contain}
+.barra{height:8px;background:#f5f5f5;border-radius:12px;overflow:hidden;margin-bottom:24px}
+.barra i{display:block;height:100%;border-radius:12px;background:linear-gradient(to right,#e6a079,#ca4b07);transition:width .4s}
+main{display:flex;flex-wrap:wrap;gap:24px;animation:ent .2s ease-out;align-content:flex-start}
+main.cen{align-content:center;min-height:calc(100dvh - 160px)}
+main>*{width:100%}
+@keyframes ent{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+h1,h2{text-align:center}
+.t18{font-size:18px;line-height:28px;font-weight:700;text-align:center;max-width:300px;margin:0 auto}
+.t18.lar{font-size:20px;line-height:28px;max-width:none}
+.sub.g{font-size:16px;line-height:24px}
+.lar{color:#ca4b07}
+.sub{font-size:14px;line-height:20px;text-align:center;color:#fafafa}
+.sub p+p,.sub br+br{margin-top:0}
+.sub .linha{display:block}
+.centro{text-align:center}
+.cx14{font-size:14px;line-height:20px;text-align:center}
+/* botão */
+.btn{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:72px;padding:24px;border-radius:12px;background:#ca4b07;color:#fff;font-weight:700;font-size:16px;line-height:24px;text-align:center;text-decoration:none;box-shadow:0 8px 0 0 #ac4006;margin-bottom:8px;text-transform:uppercase}
+.btn:active{transform:translateY(4px);box-shadow:0 4px 0 0 #ac4006}
+.pulso{position:absolute;inset:0;border-radius:12px;background:rgba(202,75,7,.8);animation:pulso 1s ease-out infinite;pointer-events:none}
+@keyframes pulso{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.06,1.18);opacity:0}}
+.btn span.tx{position:relative}
+/* cartões de opção */
+.ops{display:flex;flex-direction:column;gap:8px}
+.op{display:flex;align-items:center;gap:12px;width:100%;min-height:66px;padding:12px 16px;border-radius:12px;background:#e6a079;border:1px solid #ca4b07;color:#000;text-align:left;font-size:14px;line-height:20px;font-weight:500}
+.op .em{font-size:30px;line-height:30px;margin:-6px 0}
+.op .tx{flex:1}
+.ops.txt .op .tx{text-align:center}
+.ck{flex:none;width:28px;height:28px;border:1px solid #ca4b07;border-radius:6px;display:flex;align-items:center;justify-content:center}
+.op.sel .ck{background:#ca4b07}
+.op.sel .ck::after{content:'';width:12px;height:7px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
+/* idade */
+.gr2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.idade{display:flex;align-items:center;justify-content:center;aspect-ratio:850/828;border-radius:12px;border:1px solid #000;background:#000;color:#fff}
+.idade>span{width:128px;height:124px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:radial-gradient(circle at 50% 30%,#ca4b07 0,#6a2704 55%,#2a1208 100%)}
+.idade small{font-size:10px;font-weight:700;letter-spacing:.06em;color:#f3c9ad}
+.idade b{font-size:24px;line-height:28px;font-weight:900}
+.idade em{font-style:normal;font-size:10px;font-weight:700;color:#ca4b07;letter-spacing:-1px;margin-top:4px}
+/* espelho */
+.esp{display:flex;flex-direction:column;align-items:center;background:#e6a079;border:1px solid #ca4b07;border-radius:12px;overflow:hidden;color:#fff;font-size:14px;font-weight:500;text-align:center;padding:12px 12px 8px}
+.esp img{width:62%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.esp span{padding:10px 0 4px;line-height:20px;flex:1;display:flex;align-items:center;justify-content:center}
+/* lista com imagem */
+.li{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:74px;padding:8px 8px 8px 16px;border-radius:12px;background:#e6a079;border:1px solid #ca4b07;color:#fff;text-align:left;font-size:14px;line-height:20px;font-weight:500}
+.li img{width:52px;height:58px;border-radius:8px;object-fit:cover;flex:none}
+.foto{width:100%;border-radius:12px;object-fit:cover}
+/* carrossel */
+.car{position:relative}
+.car .fx{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;gap:0}
+.car .fx::-webkit-scrollbar{display:none}
+.car .fx img{flex:none;width:100%;aspect-ratio:1;object-fit:cover;scroll-snap-align:center}
+.car .set{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.8);color:#fff;font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;border:1px solid #333}
+.car .set.e{left:8px}.car .set.d{right:8px}
+.pts{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.pts i{width:8px;height:8px;border-radius:50%;background:#3a3a3a}
+.pts i.on{width:16px;border-radius:8px;background:#ca4b07}
+/* oferta */
+.o24{max-width:300px;margin:0 auto;font-size:24px;line-height:32px;font-weight:900;color:#f00;text-align:center}
+.o16{font-size:16px;line-height:24px;font-weight:700;text-align:center}
+.o18r{font-size:18px;line-height:28px;font-weight:900;font-style:italic;color:#fe0606;text-align:center}
+.o18{font-size:18px;line-height:28px;font-weight:900;text-align:center}
+.o14{font-size:14px;line-height:20px;font-weight:900;text-align:center}
+.vs{width:100%;max-width:400px;margin:0 auto}
+.preco{display:flex;align-items:center;gap:12px;background:#f5f5f5;border:1px solid #e5e5e5;border-radius:12px;padding:16px;color:#000}
+.preco svg{flex:none;width:24px;height:24px;color:#fe5858}
+.preco .a{flex:1}.preco .a b{display:block;font-size:14px;line-height:20px;font-weight:900}
+.preco .a s{display:block;font-size:12px;line-height:16px;color:#444}
+.preco .b{background:rgba(0,0,0,.1);border-radius:10px;padding:6px 12px;text-align:center;color:#fe5858}
+.preco .b small{display:block;font-size:12px;line-height:16px;font-weight:500;opacity:.9}
+.preco .b strong{display:block;font-size:24px;line-height:32px;font-weight:700}
+.ben{border:1px solid #fff;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:16px;font-size:14px;line-height:20px}
+.ben h3{font-size:14px;line-height:20px;font-weight:900;text-align:center}
+.ben .it{display:flex;gap:10px}.ben .it svg{flex:none;width:20px;height:20px;color:#ca4b07;margin-top:0}
+.ben .it b{display:block;color:#ca4b07;font-weight:700}
+.gar{background:#fff;color:#000;border-radius:12px;padding:20px;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+.gar svg{width:48px;height:48px;color:#ca4b07}
+.gar b{font-size:14px;line-height:20px;font-weight:700}
+.gar .r0{font-size:16px}
+</style>
 </head>
 <body>
-<main class="app" id="app" aria-live="polite"></main>
-<script src="cinturao.js"></script>
-<script src="../quiz/motor.js"></script>
+<div id="root"><div class="wrap"><header><button class="voltar" id="volta" aria-label="Voltar" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><img class="logo" src="img/logo.png" alt="Michele Salla"><span></span></header><div id="bar"></div><main id="app"></main></div></div>
+<script>
+/* ============ DADOS: palavras da referência; só a promessa e os fatos da Michele mudam ============ */
+const SLUG = 'cinturao-p2o'
+const CHECKOUT = 'https://payfast.greenn.com.br/206594/offer/Zq5HyF'
+const VTURB = { conta: '9406f62d-bd68-44a6-971a-c0a91bdff3c8', player: '6aff43919dd4ab1ca5cc7b29' }
+const E = (t, e) => ({ t, e })
+const PAGS = {
+  capa: { n: 1, tipo: 'capa', prog: 0, prox: 'idade' },
+  idade: { n: 2, tipo: 'idade', prog: 6, titulo: 'Qual é a sua idade?', prox: 'espelho', ops: ['25 - 34', '35 - 44', '45 - 54', '55+'] },
+  espelho: { n: 3, tipo: 'espelho', prog: 12, titulo: 'Quando você se olha no espelho, você sente que:', prox: 'q3',
+    ops: [['Sou falsa magra', 'esp1'], ['Estou acima do peso', 'esp2'], ['Já emagreci, mas estou flácida', 'esp3'], ['Evito até me olhar direito', 'esp4']] },
+  q3: { n: 4, tipo: 'lista', prog: 18, titulo: 'Onde você mais gostaria de ver definição primeiro?', prox: 'q5',
+    ops: [['Barriga mais sequinha;', 'q3a'], ['Glúteos empinados;', 'q3b'], ['Pernas mais grossas e firmes;', 'q3c'], ['Corpo todo mais desenhado.', 'q3d']] },
+  q5: { n: 5, tipo: 'emoji', prog: 24, titulo: 'Como seu peso costuma variar?',
+    ops: [['Ganho peso rápido e perco lentamente;', '😕', 'bio-endo'], ['Ganho e perco peso com facilidade;', '😭', 'bio-meso'], ['Tenho dificuldade em ganhar peso.', '🥲', 'bio-ecto']] },
+  'bio-endo': { n: 6, tipo: 'bio', prog: 29, img: 'bio1', titulo: 'Parece que você tem o biotipo endomorfo.', prox: 'info',
+    sub: 'Você pode ter tendência a perder peso lentamente, mas isso não significa que a mudança seja impossível.\nSeu plano foi desenvolvido para secar barriga enquanto define coxas e bumbum, em casa' },
+  'bio-meso': { n: 6, tipo: 'bio', prog: 29, img: 'bio2', titulo: 'Parece que você tem o biotipo mesomorfo.', prox: 'info',
+    sub: 'Seu corpo muda rapidamente, por isso você precisa da abordagem certa para alcançar e manter seu objetivo físico.\nSeu plano foi desenvolvido para secar barriga enquanto define coxas e bumbum, em casa' },
+  'bio-ecto': { n: 6, tipo: 'bio', prog: 29, img: 'bio3', titulo: 'Parece que você tem o biotipo ectomorfo.', prox: 'info',
+    sub: 'Você pode ter dificuldades para ganhar peso ou massa muscular, mas isso não significa que você não consiga. Tudo o que você precisa é a abordagem correta.\nSeu plano foi desenvolvido para secar barriga enquanto define coxas e bumbum, em casa.' },
+  info: { n: 7, tipo: 'info', prog: 35, titulo: 'Você não está sozinha!!!', prox: 'q6', botao: 'QUERO CONTINUAR',
+    sub: 'Mulheres como você carregam no corpo a prova de batalhas invisíveis.\nOs métodos antigos (muito cardio e zero comida) estão destruindo sua massa magra e deixando seu metabolismo lento, preservando a gordura na barriga.', imgs: ['c1', 'c2', 'c3', 'c4'] },
+  q6: { n: 8, tipo: 'emoji', prog: 41, titulo: 'O Novo Estilo de Vida\n(O Encaixe Perfeito)', sub: 'Se você pudesse trocar 1h de esteira por algo eficaz, o que seria?', prox: 'q7',
+    ops: [['15min de aula por dia;', '🥰'], ['Foco total em perna/bumbum;', '😆'], ['Exercício que desenha tudo;', '😌'], ['Algo rápido e potente.', '🤫']] },
+  q7: { n: 9, tipo: 'texto', prog: 47, titulo: 'Quanto tempo você tem para se dedicar a VOCÊ por dia?', prox: 'q8',
+    ops: [['10 a 20 minutos (Rápido e Intenso);'], ['30 a 40 minutos (Um bom tempo);'], ['Mais de 1 hora;'], ['O tempo que for necessário.']] },
+  q8: { n: 10, tipo: 'emoji', prog: 53, titulo: 'Como seria a sua alimentação ideal para definir?', prox: 'q9',
+    ops: [['Comida de verdade e saborosa;', '😋'], ['Sem passar fome, jamais;', '😁'], ['Proteína e Carboidratos juntos;', '😌'], ['Receitas fáceis e gostosas.', '😍']] },
+  q9: { n: 11, tipo: 'emoji', prog: 59, titulo: 'Você sabia que abdominais tradicionais podem "estufar" sua cintura?', prox: 'q10',
+    ops: [['Sério? Faço 50 por dia!', '😊'], ['Desconfiava, sinto dores;', '🧐'], ['Não vejo definição neles;', '😨'], ['Odeio fazer abdominal.', '😝']] },
+  q10: { n: 12, tipo: 'emoji', prog: 65, titulo: 'Que intensidade você deseja treinar?', prox: 'q11',
+    ops: [['Ir aumentando aos poucos;', '🙆‍♀️'], ['Já quero suar e sentir o corpo;', '💁‍♀️'], ['Quero que você decida por mim.', '🙅‍♀️']] },
+  q11: { n: 13, tipo: 'emoji', prog: 71, titulo: 'Imagine seu corpo daqui a 30 dias.', prox: 'q12',
+    ops: [['Cintura fina e desenhada;', '😍'], ['Bumbum durinho e na nuca;', '🤩'], ['Barriga negativa/chapada;', '😬'], ['Pernas torneadas e firmes.', '🫣']] },
+  q12: { n: 14, tipo: 'texto', prog: 76, titulo: 'Em quanto tempo você gostaria de ver resultado?', prox: 'q13',
+    ops: [['7 dias (pelo menos um sinal de mudança);'], ['10 dias (quero ver a diferença nas roupas);'], ['14 dias (quero mudar de verdade);'], ['Não importa, desde que eu emagreça.']] },
+  q13: { n: 15, tipo: 'emoji', prog: 82, titulo: 'Qual roupa você vai usar para estrear seu novo corpo?', prox: 'q14',
+    ops: [['Aquele biquíni cavado;', '😁'], ['Um vestido justo e sexy;', '🤩'], ['Jeans e cropped (sem medo);', '🤭'], ['Lingerie poderosa.', '😻']] },
+  q14: { n: 16, tipo: 'emoji', prog: 88, titulo: 'O que significa ser uma "Mulher Poderosa" para você?', prox: 'q15',
+    ops: [['Ter autoconfiança total;', '😻'], ['Amar meu reflexo no espelho;', '😘'], ['Ter energia e disposição;', '🥳'], ['Me sentir linda e forte.', '😎']] },
+  q15: { n: 17, tipo: 'emoji', prog: 94, titulo: 'Você está pronta para seguir um plano que funciona de verdade?', prox: 'oferta',
+    ops: [['Sim, é a minha VEZ!', '🤩'], ['Quero começar HOJE!', '😘'], ['Adeus, falsa magra!', '😻'], ['100% comprometida.', '😝']] },
+  oferta: { n: 18, tipo: 'oferta', prog: 100 },
+}
+/* ============ RASTREIO / PIXEL / CLARITY (iguais aos outros quizzes) ============ */
+const q = new URLSearchParams(location.search)
+const r = document.createElement('script'); r.async = true; r.src = 'https://painel.michelesalla.com.br/rastreio.js'; r.dataset.slug = SLUG; r.dataset.checkout = 'sim'; document.body.appendChild(r)
+const PIXEL_ATIVO = location.hostname === 'quiz.michelesalla.com.br'
+if (PIXEL_ATIVO) {
+  !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s) }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js')
+  fbq('init', '991344998762063'); fbq('track', 'PageView')
+}
+window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments) }
+const marca = (...a) => { try { window.clarity(...a) } catch (e) {} }
+fetch('https://agenciaptk.com.br/api/ptk/site?d=' + encodeURIComponent(location.hostname)).then(r => r.ok ? r.json() : null).then(c => {
+  const id = c && c.clarity ? String(c.clarity).replace(/[^a-z0-9]/gi, '') : ''
+  if (!id || document.querySelector('script[src*="clarity.ms/tag/"]')) return
+  const t = document.createElement('script'); t.async = true; t.src = 'https://www.clarity.ms/tag/' + id; document.head.appendChild(t)
+}).catch(() => {})
+marca('set', 'quiz', 'cinturao'); marca('set', 'promessa', 'p2'); marca('set', 'vsl', 'oferta')
+;['utm_content', 'utm_campaign', 'utm_medium'].forEach(c => q.get(c) && marca('set', c, q.get(c).slice(0, 100)))
+let cliqueContado = false
+window.cliqueComprar = () => {
+  marca('event', 'clique_comprar'); marca('upgrade', 'clique_comprar')
+  if (PIXEL_ATIVO && !cliqueContado && window.fbq) { cliqueContado = true; fbq('trackCustom', 'CliqueComprar', { value: '47', currency: 'BRL', content_name: 'Protocolo Corpo Diva' }) }
+}
+/* ============ MOTOR ============ */
+const app = document.getElementById('app'), barra = document.getElementById('bar'), volta = document.getElementById('volta')
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const br = s => esc(s).replace(/\n/g, '<br>')
+const pilha = []
+let atual = 'capa'
+const SVG_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg>'
+const SVG_SELO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>'
+const btn = (t, acao, extra = '') => `<button class="btn" ${extra} onclick="${acao}"><span class="pulso"></span><span class="tx">${esc(t)}</span></button>`
+function vai(id) { pilha.push(atual); mostra(id) }
+function volt() { if (pilha.length) mostra(pilha.pop()) }
+volta.onclick = volt
+function esc2(i) { return PAGS[atual].ops[i] }
+function pick(i, el) {
+  const p = PAGS[atual]; const o = p.ops[i]
+  el.classList.add('sel')
+  marca('set', 'tela_' + String(p.n).padStart(2, '0'), (typeof o === 'string' ? o : o[0]).slice(0, 60))
+  setTimeout(() => vai(p.tipo === 'emoji' && o[2] ? o[2] : p.prox), 260)
+}
+window.pick = pick; window.vai = vai
+function carrossel(imgs) {
+  return `<div class="car"><div class="fx">${imgs.map(s => `<img src="img/${s}.webp" alt="" loading="lazy">`).join('')}</div>
+  <button class="set e" aria-label="Anterior" onclick="rola(this,-1)">‹</button><button class="set d" aria-label="Próximo" onclick="rola(this,1)">›</button>
+  <div class="pts">${imgs.map((_, k) => `<i class="${k ? '' : 'on'}"></i>`).join('')}</div></div>`
+}
+window.rola = (b, d) => { const f = b.parentNode.querySelector('.fx'); f.scrollBy({ left: d * f.clientWidth, behavior: 'smooth' }) }
+document.addEventListener('scroll', e => {
+  const f = e.target; if (!f.classList || !f.classList.contains('fx')) return
+  const k = Math.round(f.scrollLeft / f.clientWidth); [...f.parentNode.querySelectorAll('.pts i')].forEach((d, j) => d.classList.toggle('on', j === k))
+}, true)
+function ofertaHtml() {
+  const u = new URL(CHECKOUT)
+  ;['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(c => q.get(c) && u.searchParams.set(c, q.get(c)))
+  if (q.get('utm_term')) u.searchParams.set('src', q.get('utm_term'))
+  u.searchParams.set('sck', SLUG)
+  const compra = t => `<a class="btn" href="${u.toString()}" onclick="cliqueComprar()"><span class="pulso"></span><span class="tx">${t}</span></a>`
+  const preco = `<div class="preco">${SVG_OK}<div class="a"><b>VALIDO HOJE</b><s>(OU R$47 À VISTA)</s></div><div class="b"><small>Por apenas 12x de</small><strong>R$ 4,83</strong></div></div>`
+  const it = (t, x) => `<div class="it">${SVG_OK}<div><b>${t}</b>${x || ''}</div></div>`
+  setTimeout(() => { const s = document.createElement('script'); s.async = true; s.src = `https://scripts.converteai.net/${VTURB.conta}/players/${VTURB.player}/v4/player.js`; document.head.appendChild(s) }, 0)
+  return `<h2 class="o24">PARABÉNS O SEU DESAFIO ESTÁ PRONTO</h2>
+  <p class="o16">Com base no seu perfil, você tem o PROTOCOLO CORPO DIVA pela frente com todas as ferramentas para secar a barriga, afinar a cintura, deixar a barriga durinha, construir um corpo mais firme e feminino. E eu vou te ajudar.</p>
+  <div class="vs"><vturb-smartplayer id="vid-${VTURB.player}" style="display:block;margin:0 auto;width:100%"><div style="position:relative;width:100%;padding:177.77% 0 0;background:#000"></div></vturb-smartplayer></div>
+  <p class="o18r">EU VOU TE DAR ACESSO HOJE E 7 DIAS DE GARANTIA PORQUE EU SEI QUE VOCÊ ESTÁ PRONTA.</p>
+  ${preco}${compra('COMEÇAR A MINHA TRANSFORMAÇÃO')}
+  <div class="centro"><h2 class="o18">NOSSAS ALUNAS SE PRIORIZARAM COM O <span style="color:#f00">PROTOCOLO CORPO DIVA</span></h2><p style="font-size:12px;font-weight:700;margin-top:4px">É sua vez de se priorizar. Você merece essa mudança!</p></div>
+  ${carrossel(['c1', 'c2', 'c3', 'c4', 'c5'])}
+  <div class="centro"><div style="font-size:18px">⭐⭐⭐⭐⭐</div><p class="o14">BASEADO EM MAIS DE 5 MIL ALUNAS QUE JÁ TREINARAM COM A MICHELE. Junte-se às milhares de mulheres que já transformaram o corpo com o meu <span style="color:#fb0909">PROTOCOLO CORPO DIVA</span>.</p></div>
+  <div class="ben"><h3>🎁 SEU DESAFIO ESTÁ PRONTO E VOCÊ JÁ PODE COMEÇAR HOJE MESMO</h3>
+    ${it('Treinos pensando na estética do corpo feminino:', '<br>Nada de treinar aleatório. Aqui você treina com estratégia, progressão pra definir do jeito certo;')}
+    ${it('Os 15 minutos que mudam sua barriga de verdade:', '<br>Aulas curtas, direto no músculo que segura a barriga por dentro, que substituem 1.000 abdominais e afinam sua cintura real;')}
+    ${it('Aqui a gente vai direto no que te incomoda:', '<br>Pochete, braço mole, coxa sem definição… Você não precisa fazer mais, precisa fazer do jeito certo;')}
+    ${it('Sem treinos longos. Sem dieta restritiva. Sem achismo.')}</div>
+  ${preco}${compra('RECEBER MEU PLANO AGORA')}
+  <div class="gar">${SVG_SELO}<b class="r0">Seu risco é zero!</b><b>Garantia de Devolução de 100% do Dinheiro</b><b>Acreditamos que nosso plano pode funcionar para você. Entre hoje, faça as aulas e, se em 7 dias você achar que não é pra você, pede o reembolso e recebe 100% do valor de volta.</b></div>
+  <h2 class="o18">ACESSO IMEDIATO!</h2>
+  <h2 class="o18" style="font-weight:700">🎁 Não Saia Desta Página para Não Perder Esta Oferta Especial!</h2>
+  ${compra('RECEBER MEU PLANO AGORA')}`
+}
+function mostra(id) {
+  atual = id; const p = PAGS[id]
+  window.plBloco = p.n
+  marca('event', 'tela_' + String(p.n).padStart(2, '0') + '_' + id)
+  volta.hidden = !pilha.length
+  barra.innerHTML = p.tipo === 'capa' ? '' : (p.tipo === 'oferta' ? '' : `<div class="barra"><i style="width:${Math.max(p.prog, 6)}%"></i></div>`)
+  let h = ''
+  if (p.tipo === 'capa') {
+    h = `<h1 style="font-size:20px;line-height:28px;font-weight:700;color:#ca4b00;text-transform:uppercase">DESCUBRA COMO AFINAR A CINTURA E PERDER ATÉ 18 KG DE GORDURA EM ATÉ 30 DIAS</h1>
+    <p class="sub" style="font-weight:700">Transforme seu corpo com aulas rápidas de 15 minutos por dia, em casa — para perder gordura da barriga e deixar a cintura durinha, com uma alimentação saborosa.</p>
+    <img class="foto" src="img/poster.webp" alt="Michele Salla" width="350" height="467" style="aspect-ratio:3/4">
+    <div class="centro" style="padding:12px 0"><div style="font-size:22px;letter-spacing:2px;color:#f5b301">★★★★★</div><div style="font-size:14px;font-weight:700">Mais de 5 mil alunas já treinaram com a Michele</div></div>
+    <p class="cx14">Se você faz abdominal e continua sem resultado, seu método está ultrapassado. Destrave seus resultados agora mesmo!</p>
+    <div>${btn('EU QUERO', "vai('idade')")}<p class="cx14" style="margin-top:12px">Leva menos de 1 minuto</p></div>`
+  } else if (p.tipo === 'idade') {
+    h = `<h2 class="t18">${esc(p.titulo)}</h2><div class="gr2">${p.ops.map((o, i) => `<button class="idade" onclick="pick(${i},this)"><span><small>IDADE:</small><b>${o}</b><em>››››</em></span></button>`).join('')}</div>`
+  } else if (p.tipo === 'espelho') {
+    h = `<h2 class="t18">${esc(p.titulo)}</h2><div class="gr2">${p.ops.map((o, i) => `<button class="esp" onclick="pick(${i},this)"><img src="img/${o[1]}.webp" alt=""><span>${esc(o[0])}</span></button>`).join('')}</div>`
+  } else if (p.tipo === 'lista') {
+    h = `<h2 class="t18">${esc(p.titulo)}</h2><div class="ops">${p.ops.map((o, i) => `<button class="li" onclick="pick(${i},this)"><span>${esc(o[0])}</span><img src="img/${o[1]}.webp" alt=""></button>`).join('')}</div>`
+  } else if (p.tipo === 'emoji' || p.tipo === 'texto') {
+    h = `<div><h2 class="t18${p.sub ? ' lar' : ''}">${br(p.titulo)}</h2>${p.sub ? `<p class="sub g" style="margin-top:8px">${esc(p.sub)}</p>` : ''}</div>
+    <div class="ops${p.tipo === 'texto' ? ' txt' : ''}">${p.ops.map((o, i) => `<button class="op" onclick="pick(${i},this)">${p.tipo === 'emoji' ? `<span class="em">${o[1]}</span>` : ''}<span class="tx">${esc(o[0])}</span><span class="ck"></span></button>`).join('')}</div>`
+  } else if (p.tipo === 'bio') {
+    h = `<div><h2 class="t18 lar">${esc(p.titulo)}</h2><p class="sub g" style="margin-top:8px">${br(p.sub)}</p></div><img class="foto" src="img/${p.img}.webp" alt="" style="aspect-ratio:4/3">${btn('CONTINUAR', `vai('${p.prox}')`)}`
+  } else if (p.tipo === 'info') {
+    h = `<div><h2 class="t18 lar">${esc(p.titulo)}</h2><p class="sub g" style="margin-top:8px">${br(p.sub)}</p></div>${carrossel(p.imgs)}${btn(p.botao, `vai('${p.prox}')`)}`
+  } else if (p.tipo === 'oferta') {
+    h = ofertaHtml()
+  }
+  app.className = ['capa', 'oferta'].includes(p.tipo) ? '' : 'cen'
+  app.innerHTML = h
+  scrollTo(0, 0)
+}
+mostra('capa')
+</script>
 </body>
 </html>
