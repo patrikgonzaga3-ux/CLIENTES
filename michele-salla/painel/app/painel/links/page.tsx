@@ -21,6 +21,13 @@ const GRUPOS: { titulo: string; sub?: string; links: Link[] }[] = [
     ],
   },
   {
+    titulo: 'Quiz Cinturão (novo, 02/12)',
+    sub: 'Quiz de 20 telas do mesmo produto. Para anúncio, use o link com os parâmetros de URL do padrão.',
+    links: [
+      { nome: 'Quiz Cinturão · link do anúncio', url: 'https://quiz.michelesalla.com.br/cinturao/' },
+    ],
+  },
+  {
     titulo: 'Checkout',
     sub: 'Só para consulta. Preço e oferta não mudam por aqui.',
     links: [

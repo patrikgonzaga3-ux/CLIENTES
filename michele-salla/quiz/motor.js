@@ -445,6 +445,13 @@ function desenha() {
       ${fotos(QUIZ.prova.fotos, QUIZ.prova.pendencia)}
       <p class="aviso">Os resultados variam de pessoa para pessoa.</p>
       <button class="botao" onclick="vai()">Continuar →</button>`
+  } else if (t.tipo === 'ramo') {
+    // 02/12 · Resultado em versões (quiz Cinturão): a resposta da pergunta `t.de` escolhe o texto; todas seguem para a mesma tela. Sem a resposta, mostra a primeira versão.
+    const r = t.ramos[resp[t.de]] || t.ramos[Object.keys(t.ramos)[0]]
+    if (!revisao) marca('set', 'perfil_barriga', r.titulo.replace(/^Seu perfil:\s*/, ''))
+    h += `<section class="perfil"><span class="rot">${esc(t.rot || 'O seu perfil')}</span><h2>${txt(r.titulo)}</h2><p>${txt(r.texto)}</p></section>
+      ${r.img ? `<div class="cartao" style="padding:8px">${img(r.img, 'loading="lazy"')}</div>` : ''}
+      <button class="botao" onclick="vai()">${esc(t.botao || 'Continuar')} →</button>`
   } else if (t.tipo === 'insight') {
     h += `<section class="pergunta"><h2>Talvez você se reconheça nisso</h2></section>
       <div class="ciclo">${QUIZ.insight.ciclo.map(x => `<p>${txt(x)}</p>`).join('')}</div>
