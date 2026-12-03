@@ -1,0 +1,39 @@
+{
+  "id": "laura-rosa-avatar-base",
+  "referencias": [
+    "public/images/Laura-Arrumada-hero.jpg (principal: rosto, sorriso, cabelo preso)",
+    "public/images/Foto-Laura-Barriga-hero.png (apoio: cabelo preso, look treino)"
+  ],
+  "tipo": "foto realista, retrato de avatar falante (HeyGen / gerar-avatar.mjs)",
+  "formato": { "proporcao": "9:16", "resolucao": "1080x1920", "enquadramento": "busto, do meio do peito para cima, rosto centralizado, olhando para a câmera" },
+  "rosto": {
+    "idade_aparente": "30 a 35 anos",
+    "formato": "oval, queixo suave, maçãs do rosto marcadas",
+    "pele": "clara dourada, oleosidade leve que brilha, poucas sardas discretas no nariz e bochechas, sem maquiagem pesada",
+    "olhos": "castanhos escuros, amendoados, cílios naturais",
+    "sobrancelhas": "castanhas escuras, bem desenhadas, levemente arqueadas, naturais",
+    "nariz": "reto e fino, com piercing pequeno (argola dourada) na narina esquerda dela",
+    "boca": "lábios cheios, tom rosado natural, sorriso largo e aberto mostrando os dentes superiores, dentes brancos alinhados",
+    "expressao": "alegre, acolhedora, de quem acabou de rir"
+  },
+  "cabelo": {
+    "cor": "castanho escuro com pontas e mechas levemente mais claras (loiro queimado)",
+    "estilo": "preso para trás, liso e repuxado, risca no meio, coque ou rabo baixo, sem franja, testa livre"
+  },
+  "acessorios": [
+    "brincos de argola dourada grossa, torcida",
+    "vários piercings pequenos na orelha",
+    "colar dourado de corda (cordão trançado)",
+    "pulseira fina prata/dourada com brilho"
+  ],
+  "marcas_do_corpo": ["tatuagem de árvore com raízes no antebraço esquerdo (visível quando o braço aparece)", "outras tatuagens pequenas nos braços"],
+  "corpo_e_postura": "atlética, ombros definidos, braços tonificados; postura aberta e descontraída, uma mão perto do queixo",
+  "roupa_padrao": "top de alça fina ou tomara que caia em tom nude/bege ou roxo/vinho de treino; sem estampas ou logos",
+  "cenario": "parede de ripas de madeira em tom caramelo (ou parede branca clara de casa, com luz natural)",
+  "luz": "quente e suave, frontal levemente lateral, brilho natural na pele, sem sombras duras",
+  "camera": "lente 50 mm, f/2.0, foco no olho, leve desfoque no fundo, estilo foto de celular de alta qualidade",
+  "prompt_positivo": "Realistic portrait of a Brazilian woman in her early 30s, oval face with defined cheekbones, warm light-golden skin with a natural glow and a few faint freckles across the nose and cheeks, dark brown almond-shaped eyes, natural dark brown arched eyebrows, straight slim nose with a small gold nose ring, full natural pink lips in a big open joyful smile showing white teeth. Dark brown hair with subtle sun-bleached blonde streaks, slicked back and pulled into a low bun, center part, forehead fully visible. Chunky gold twisted hoop earrings, several tiny ear piercings, thin gold rope necklace. Athletic toned shoulders and arms, a botanical tree-and-roots tattoo on the forearm. Wearing a simple nude-beige strapless top. Looking straight at the camera, one hand lightly resting near the chin, friendly and welcoming personal-trainer vibe. Warm soft natural lighting, shallow depth of field, caramel wooden slat wall background, shot on a 50mm lens, photorealistic, sharp focus on the eyes, vertical 9:16, upper-body framing, mouth neutral-to-slightly-open for lip sync.",
+  "prompt_negativo": "cartoon, 3D render, illustration, plastic skin, airbrushed, over-smoothed, extra fingers, deformed hands, asymmetrical eyes, heavy makeup, glasses, hat, text, watermark, logo, different face, different hair color, bangs, loose hair covering the face, blurry, low resolution",
+  "para_avatar_falante": "Para o HeyGen, a foto de partida deve ter a boca fechada ou levemente aberta (sorriso discreto), rosto de frente, sem a mão cobrindo o queixo e sem tatuagem ou colar fora do quadro. Mantenha o mesmo cabelo preso e o mesmo brinco em todas as cenas, para manter a identidade.",
+  "motion_prompt": "Fala de forma natural e acolhedora, olhando para a câmera, com movimentos leves de cabeça e expressão simpática."
+}
