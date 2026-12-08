@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Links da Michele Salla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0907;--card:#1a1411;--card2:#241b16;--txt:#fff4ec;--mute:#b9a496;--or:#ca4b07;--pe:#e6a079;--br:#ac4006;--ln:#33261e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;
+background-image:radial-gradient(900px 500px at 50% -120px,rgba(202,75,7,.35),transparent 70%)}
+.wrap{max-width:520px;margin:0 auto;padding:36px 16px 56px}
+.perfil{text-align:center;margin-bottom:26px}
+.avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;
+background:linear-gradient(135deg,var(--or),var(--pe));font-size:40px;font-weight:800;color:#fff;
+box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--or),0 14px 40px rgba(202,75,7,.45)}
+h1{font-size:22px;font-weight:800;letter-spacing:.2px}
+.sub{color:var(--mute);font-size:13.5px;margin-top:4px}
+.busca{width:100%;margin:18px 0 6px;padding:13px 16px;border-radius:14px;border:1px solid var(--ln);background:var(--card);
+color:var(--txt);font:500 14px 'Poppins',sans-serif;outline:none}
+.busca:focus{border-color:var(--or)}
+h2{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--pe);font-weight:700;margin:26px 4px 4px}
+.nota{color:var(--mute);font-size:12px;margin:0 4px 10px;line-height:1.45}
+.item{display:flex;align-items:center;gap:12px;margin-top:10px;background:var(--card);border:1px solid var(--ln);
+border-radius:16px;padding:12px 12px 12px 14px;transition:transform .15s,border-color .15s,background .15s}
+.item:hover{transform:translateY(-2px);border-color:var(--or);background:var(--card2)}
+.ico{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;
+background:linear-gradient(135deg,var(--or),var(--br))}
+.txt{flex:1;min-width:0;text-decoration:none;color:inherit}
+.nome{font-weight:600;font-size:14.5px;line-height:1.25}
+.url{color:var(--mute);font-size:11.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;margin-left:6px;
+background:rgba(230,160,121,.16);color:var(--pe);vertical-align:middle}
+.tag.ar{background:rgba(80,200,120,.16);color:#7be0a0}
+.cp{flex:none;border:1px solid var(--ln);background:transparent;color:var(--pe);border-radius:10px;padding:8px 10px;
+font:600 11.5px 'Poppins',sans-serif;cursor:pointer}
+.cp:hover{border-color:var(--or);color:#fff}
+.cp.ok{background:var(--or);border-color:var(--or);color:#fff}
+.vazio{display:none;text-align:center;color:var(--mute);font-size:13px;margin-top:24px}
+.rod{text-align:center;color:var(--mute);font-size:11.5px;margin-top:34px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="perfil">
+    <div class="avatar">M</div>
+    <h1>Michele Salla</h1>
+    <div class="sub">Todos os links das páginas, quizzes e painéis</div>
+    <input class="busca" id="busca" type="search" placeholder="Buscar link…" autocomplete="off">
+  </div>
+  <div id="lista"></div>
+  <div class="vazio" id="vazio">Nenhum link encontrado.</div>
+  <div class="rod">Página interna, não aparece no Google.<br>Para incluir ou tirar um link, peça ao Patrik.</div>
+</div>
+<script>
+// Lista escrita à mão: quando uma página nova entrar ou sair do ar, edite aqui.
+// ar:true = no ar para o público · ar:false = prévia/revisão ou interno
+var GRUPOS=[
+ {t:'Quizzes (quiz.michelesalla.com.br)',n:'Os links dos anúncios. Quiz Corpo Diva sorteia a promessa e o lugar da VSL; os com ?p e ?v fixam uma versão.',l:[
+  {i:'🔥',n:'Quiz Cinturão (novo)',u:'https://quiz.michelesalla.com.br/cinturao/',ar:true},
+  {i:'💃',n:'Quiz Corpo Diva · sorteio (link dos anúncios)',u:'https://quiz.michelesalla.com.br/corpodiva/',ar:true},
+  {i:'1️⃣',n:'Corpo Diva · P1 18 kg · VSL na capa',u:'https://quiz.michelesalla.com.br/corpodiva/?p=1&v=i',ar:true},
+  {i:'1️⃣',n:'Corpo Diva · P1 18 kg · VSL na oferta',u:'https://quiz.michelesalla.com.br/corpodiva/?p=1&v=o',ar:true},
+  {i:'2️⃣',n:'Corpo Diva · P2 Barriga durinha · VSL na capa',u:'https://quiz.michelesalla.com.br/corpodiva/?p=2&v=i',ar:true},
+  {i:'2️⃣',n:'Corpo Diva · P2 Barriga durinha · VSL na oferta',u:'https://quiz.michelesalla.com.br/corpodiva/?p=2&v=o',ar:true},
+  {i:'3️⃣',n:'Corpo Diva · P3 5 mil alunas · VSL na capa',u:'https://quiz.michelesalla.com.br/corpodiva/?p=3&v=i',ar:true},
+  {i:'3️⃣',n:'Corpo Diva · P3 5 mil alunas · VSL na oferta',u:'https://quiz.michelesalla.com.br/corpodiva/?p=3&v=o',ar:true}
+ ]},
+ {t:'Painel',n:'Painel de Lucro com os números dos anúncios e das vendas.',l:[
+  {i:'📊',n:'Painel de Lucro',u:'https://painel.michelesalla.com.br/painel',ar:false},
+  {i:'🧭',n:'Painel · aba Links Corpo Diva',u:'https://painel.michelesalla.com.br/painel/links',ar:false},
+  {i:'🧪',n:'Painel · aba Quiz Diva',u:'https://painel.michelesalla.com.br/painel/quiz',ar:false}
+ ]},
+ {t:'Prévias para revisão',n:'Páginas de revisão, sem indexar. Não são as do ar.',l:[
+  {i:'📝',n:'Desafio 7 em 7 (prévia)',u:'https://clientes-phi-six.vercel.app',ar:false},
+  {i:'🖤',n:'Black Diva (prévia)',u:'https://clientes-phi-six.vercel.app/michele-salla/black-diva/',ar:false},
+  {i:'🖼️',n:'Criativos (imagens)',u:'https://clientes-phi-six.vercel.app/michele-salla/criativos/',ar:false},
+  {i:'🧘',n:'Quiz Pilates · revisão',u:'https://clientes-phi-six.vercel.app/michele-salla/quiz-pilates/revisao/',ar:false},
+  {i:'🔎',n:'Quiz Diva · revisão das telas',u:'https://clientes-phi-six.vercel.app/michele-salla/quiz/revisao/',ar:false}
+ ]},
+ {t:'Checkout (só consulta)',n:'Preço e oferta não mudam por aqui.',l:[
+  {i:'🛒',n:'CORPO DE DIVA · R$ 47 ou 12x R$ 4,83',u:'https://payfast.greenn.com.br/206594/offer/Zq5HyF',ar:true}
+ ]}
+];
+var lista=document.getElementById('lista'),vazio=document.getElementById('vazio');
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function render(q){
+  q=(q||'').toLowerCase().trim();var h='',achou=0;
+  GRUPOS.forEach(function(g){
+    var ls=g.l.filter(function(x){return !q||(x.n+' '+x.u+' '+g.t).toLowerCase().indexOf(q)>-1});
+    if(!ls.length)return;achou+=ls.length;
+    h+='<h2>'+esc(g.t)+'</h2><div class="nota">'+esc(g.n)+'</div>';
+    ls.forEach(function(x){
+      h+='<div class="item"><div class="ico">'+x.i+'</div>'+
+      '<a class="txt" href="'+esc(x.u)+'" target="_blank" rel="noopener noreferrer"><div class="nome">'+esc(x.n)+
+      (x.ar?'<span class="tag ar">no ar</span>':'<span class="tag">interno</span>')+'</div><div class="url">'+esc(x.u.replace(/^https?:\/\//,''))+'</div></a>'+
+      '<button class="cp" data-u="'+esc(x.u)+'">Copiar</button></div>';
+    });
+  });
+  lista.innerHTML=h;vazio.style.display=achou?'none':'block';
+}
+lista.addEventListener('click',function(e){
+  var b=e.target.closest('.cp');if(!b)return;
+  var u=b.getAttribute('data-u');
+  function ok(){b.textContent='Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1400)}
+  try{navigator.clipboard.writeText(u).then(ok,function(){fb(u);ok()})}catch(_){fb(u);ok()}
+});
+function fb(u){var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}document.body.removeChild(t)}
+document.getElementById('busca').addEventListener('input',function(e){render(e.target.value)});
+render('');
+</script>
+</body>
+</html>
