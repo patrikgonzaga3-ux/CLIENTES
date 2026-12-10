@@ -42,3 +42,11 @@ Rodízio da semana: seg a dom trocam as receitas (do calendário de vídeos), a 
 1. Aprovar o modelo visual (fonte, cor, posição do texto) com 3 stories de teste.
 2. Confirmar que a automação de story continua mandando a oferta direto (hoje sem portão "Já segui").
 3. Dizer se quer Facebook stories (precisa conectar a página).
+
+## Primeiros stories (10/12), imagens do Higgsfield + texto por cima (PIL)
+| Quando (Fortaleza) | Arquivo | Job |
+|---|---|---|
+| 10/12 18:30 | banana_story.png (prova, bananas) | 83ab8b62bbc94b76aff749033cdc7863 |
+| 10/12 20:30 | cookie_story.png (dor + cookies) | cb5b1cafbb654e11bbc32290d57e5207 |
+| 11/12 09:00 | choco_story.png (oferta, 200 receitas) | b225dacc85e24a8b8b93cc57179bd486 |
+Layout: título e CTA empilhados no meio-baixo (rosto livre; nada nos 250 px de cima nem nos 340 de baixo). Fonte Inter ExtraBold.
