@@ -35,3 +35,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: passo 4 feito, Instagram criado (confirmar @ final). Passo 5: página do Facebook.
 - 10/12: capa do YouTube refeita: tudo dentro da área segura (1546x423 central, x507-2053, y508-931).
 - 10/12: passo 5 (Facebook) feito pelo Patrik. Passo 6: roteiro do canal em identidade/YOUTUBE_PASSO6.md.
+- 10/12: passo 6 (YouTube) feito pelo Patrik. Passo 7: TikTok, roteiro em identidade/TIKTOK_PASSO7.md.
