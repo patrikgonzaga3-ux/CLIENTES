@@ -29,3 +29,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: pasta criada, plano e rascunhos de bio.
 - 10/12: passo 1 feito. Nome "Receitas da Laura Rosa", @receitasdalaurarosa nas 4 redes (disponibilidade a conferir na criação).
 - 10/12: passo 2 aprovado (foto de perfil). Passo 3: banners gerados em banners/ (YouTube, Facebook, 4 destaques), aguardando OK.
+- 10/12: banners refeitos (verde-oliva, rosto da Laura + comidas do ebook), aguardando OK do Patrik.
