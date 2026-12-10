@@ -31,3 +31,5 @@ O botão não verifica o seguir de verdade (a Meta não deixa); confia no clique
 IDs de ramo: comentário `btn_1`; DM `ig_btn_0` (confirmado no get_flow).
 
 - 10/12: palavra QUERO adicionada (comentário e DM), por causa do vídeo do pão de arroz. Palavras: RECEITAS, RECEITA, SECAR, EU QUERO, QUERO, SECAM.
+
+- 10/12: palavra SIM adicionada (comentário e DM), por causa do vídeo dos cookies. Palavras: RECEITAS, RECEITA, SECAR, EU QUERO, QUERO, SECAM, SIM.
