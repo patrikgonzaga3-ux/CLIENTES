@@ -11,7 +11,7 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 ## 2. Contas (preencher conforme criar)
 | Rede | Nome | @ | Criada? | Conectada em |
 |---|---|---|---|---|
-| Instagram | Receitas da Laura Rosa | @receitasdalaurarosa (reserva @receitas.laurarosa) | não | Gravyx, UMCLIQUE |
+| Instagram | Receitas da Laura Rosa | @receitasdalaurarosa (reserva @receitas.laurarosa) | sim (10/12) | Gravyx, UMCLIQUE |
 | TikTok | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
 | YouTube | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
 | Facebook | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool, UMCLIQUE |
@@ -32,3 +32,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: banners refeitos (verde-oliva, rosto da Laura + comidas do ebook), aguardando OK do Patrik.
 - 10/12: capas YouTube/Facebook refeitas no estilo da referência (tons quentes, rosto, cartões de comida). Aguardando OK. Scripts de geração fora do repo (scratchpad).
 - 10/12: capas e destaques aprovados. Passo 4 (Instagram) em andamento; ver identidade/INSTAGRAM_PASSO4.md.
+- 10/12: passo 4 feito, Instagram criado (confirmar @ final). Passo 5: página do Facebook.
