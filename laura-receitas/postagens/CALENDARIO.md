@@ -10,8 +10,11 @@ Sem número, sem promessa de corpo/saúde (BRAND.md). Automação de comentário
 | 11/12 | 19:00 | reel-pudim-maca-laura | 329d0592241f4aeaa8af51abe768d2a6 |
 | 12/12 | 12:00 | brownie-iogurte-grego-laura | de64258e2bf6495ea038326c39c03923 |
 | 12/12 | 19:00 | chocotone-fit-laura_720p_v2 | 0c45465f24dd4958935c55c77dfc047d |
+| 13/12 | 12:00 | receita-sorvete-banana-laura | (ver Upload-Post) |
+| 13/12 | 19:00 | gelato-cafe-laura_720p | (ver Upload-Post) |
 
-## Segurados (decisão do Patrik)
+## Antes segurados, liberados pelo Patrik (10/12)
 - gelato-cafe-laura: fala "empurrãozinho no intestino" e "segurar o inchaço" (promessa médica).
 - receita-sorvete-banana-laura: fala "sem subir o açúcar no sangue" e "barriga trincada".
-- Fora: receita-lado-a-lado (comparação interna, não é 9:16) e lipo-sem-agulha (anúncio do Efeito Lipo).
+Legendas dessas duas não repetem a fala de saúde/corpo.
+- Fora: lipo-sem-agulha (pedido do Patrik). receita-lado-a-lado fora por qualidade (720x640, comparação interna, não é 9:16).
