@@ -18,3 +18,9 @@ Sem número, sem promessa de corpo/saúde (BRAND.md). Automação de comentário
 - receita-sorvete-banana-laura: fala "sem subir o açúcar no sangue" e "barriga trincada".
 Legendas dessas duas não repetem a fala de saúde/corpo.
 - Fora: lipo-sem-agulha (pedido do Patrik). receita-lado-a-lado fora por qualidade (720x640, comparação interna, não é 9:16).
+
+## Publicado na hora (10/12, ~14:40 Brasília)
+receita-pao-arroz-laura (1080x1920, 54 s) · legenda pede RECEITA · job fef8c15a20614dc5a11437f851cf5504
+- Instagram: https://www.instagram.com/reel/DgxtPFRBxPN/
+- TikTok: https://www.tiktok.com/@receitas.da.laura1/video/7717730806793293074
+- YouTube: https://www.youtube.com/watch?v=4K_yj1_3lnQ

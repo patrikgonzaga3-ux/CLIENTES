@@ -46,3 +46,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: automação virou funil de venda (R$ 19,90, 200 receitas, checkout Greenn da página) com 3 follow-ups; ver automacao/UMCLIQUE_EBOOK.md. Número certo: 200 receitas (os vídeos falam 100/500).
 - 10/12: portão "Já segui" montado no comentário e na DM (UMCLIQUE). Falta teste real: comentar RECEITA num post e mandar DM de outra conta.
 - 10/12: Patrik testou o portão "Já segui" (comentário e DM): funcionou. Plano de 12 passos concluído. Próximos: vídeos novos a partir de 14/12, Facebook no Upload-Post, nome do TikTok, brownie/chocotone em 1080p.
+- 10/12: pão de arroz publicado na hora nas 3 redes (links em postagens/CALENDARIO.md). Skill laura-receitas-social criada e usada pela 1ª vez.
