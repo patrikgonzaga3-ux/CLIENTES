@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automação do Instagram · Receitas da Laura Rosa</title>
+<meta name="claude:search" content="Mapa visual da automação de mensagens do Instagram @receitasdalaurarosa: o que dispara cada resposta (comentário, Direct, story), o texto de cada mensagem e o estado de cada automação. Tons de pêssego, marrom e rosa. Também chamado de fluxo de DM ou funil do ebook de receitas.">
+<style>
+:root{--bg:#fcf0e4;--card:#fff;--brown:#5c2e22;--rose:#cd4e68;--sand:#e9d3bd;--ok:#1f8a4c;--off:#9a7b6b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--brown);line-height:1.45}
+header{padding:28px 20px 8px;max-width:980px;margin:0 auto}
+h1{margin:0 0 4px;font-size:26px}
+header p{margin:0;color:#8a5b4a}
+main{max-width:980px;margin:0 auto;padding:12px 20px 48px;display:grid;gap:18px}
+.flow{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 4px 18px rgba(92,46,34,.08)}
+.flow h2{margin:0 0 4px;font-size:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;color:#fff;background:var(--ok)}
+.tag.off{background:var(--off)}
+.gatilho{margin:8px 0 12px;font-size:14px;color:#8a5b4a}
+.gatilho b{color:var(--brown)}
+.steps{display:grid;gap:8px}
+.step{border-left:4px solid var(--rose);background:#fff7f2;border-radius:0 12px 12px 0;padding:10px 14px;font-size:14px;white-space:pre-line}
+.step small{display:block;font-weight:700;color:var(--rose);text-transform:uppercase;letter-spacing:.04em;font-size:11px;margin-bottom:2px}
+.step.espera{border-left-color:var(--sand);background:#f6ece1;color:#8a5b4a;font-style:italic}
+.step.publico{border-left-color:#e0a24a}
+.aviso{background:#fff3cf;border-radius:14px;padding:14px 16px;font-size:14px}
+.aviso b{display:block;margin-bottom:4px}
+a{color:var(--rose)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Automação do Instagram</h1>
+  <p>@receitasdalaurarosa · canal conectado na UMCLIQUE · atualizado em 10/12/2026</p>
+</header>
+<main>
+  <section class="flow">
+    <h2>1. Comentário nos posts <span class="tag">ATIVA</span></h2>
+    <div class="gatilho"><b>Dispara quando</b> alguém comenta <b>RECEITAS, SECAR, EU QUERO ou SECAM</b> em qualquer post ou reel.</div>
+    <div class="steps">
+      <div class="step publico"><small>Resposta pública no comentário</small>Te mandei no Direct! 💌 Se não aparecer, olha em Solicitações de mensagem.</div>
+      <div class="step"><small>Direct · na hora</small>Oi! 🍫 Seu ebook de receitas está aqui:
+
+https://teamlaurarosa.com.br/receitas-que-secam/
+
+Salva esta conversa pra não perder o link 📌</div>
+      <div class="step espera">espera 45 segundos</div>
+      <div class="step"><small>Direct · engajamento</small>Me conta: o que você mais quer ver aqui no perfil? Responde com DOCE, LANCHE ou SOBREMESA que eu priorizo 💕</div>
+      <div class="step espera">espera 1 hora</div>
+      <div class="step"><small>Direct · follow-up</small>Conseguiu abrir o ebook? 😊 Se o link não abriu, me chama aqui que eu te ajudo. E segue o perfil pra ver as próximas receitas! 🍫</div>
+    </div>
+  </section>
+
+  <section class="flow">
+    <h2>2. Mensagem no Direct <span class="tag">ATIVA</span></h2>
+    <div class="gatilho"><b>Dispara quando</b> alguém manda <b>RECEITAS, SECAR, EU QUERO ou SECAM</b> no Direct.</div>
+    <div class="steps">
+      <div class="step"><small>Direct · na hora</small>Oi! 🍫 Seu ebook de receitas está aqui:
+
+https://teamlaurarosa.com.br/receitas-que-secam/
+
+Salva esta conversa pra não perder o link 📌</div>
+      <div class="step espera">espera 45 segundos</div>
+      <div class="step"><small>Direct · engajamento</small>Me conta: o que você mais quer ver aqui no perfil? Responde com DOCE, LANCHE ou SOBREMESA que eu priorizo 💕</div>
+      <div class="step espera">espera 1 hora</div>
+      <div class="step"><small>Direct · follow-up</small>Conseguiu abrir o ebook? 😊 Se o link não abriu, me chama aqui que eu te ajudo. E segue o perfil pra ver as próximas receitas! 🍫</div>
+    </div>
+  </section>
+
+  <section class="flow">
+    <h2>3. Resposta a story <span class="tag">ATIVA</span></h2>
+    <div class="gatilho"><b>Dispara quando</b> alguém responde a qualquer story, com qualquer texto.</div>
+    <div class="steps">
+      <div class="step"><small>Direct · na hora</small>Que bom que você curtiu! 🍫 Aqui está o seu ebook de receitas:
+
+https://teamlaurarosa.com.br/receitas-que-secam/
+
+Salva esta conversa pra não perder o link 📌</div>
+      <div class="step espera">espera 1 hora</div>
+      <div class="step"><small>Direct · follow-up</small>Conseguiu abrir o ebook? 😊 Se o link não abriu, me chama aqui que eu te ajudo.</div>
+    </div>
+  </section>
+
+  <section class="flow">
+    <h2>4. Boas-vindas a qualquer mensagem <span class="tag off">PAUSADA</span></h2>
+    <div class="gatilho"><b>Por que pausada:</b> ela responde a qualquer mensagem e dispararia antes da automação 2. Quem digitasse RECEITAS receberia só a boas-vindas, sem o link. Fica guardada, sem uso.</div>
+  </section>
+
+  <section class="aviso">
+    <b>O que o Instagram não permite</b>
+    O Instagram não avisa nenhuma ferramenta quando alguém começa a seguir o perfil. Por isso não existe mensagem automática para "novo seguidor". Quem quer o ebook entra por comentário, Direct ou story. O follow-up fica dentro da janela de 24 horas em que o Instagram deixa responder.
+  </section>
+</main>
+</body>
+</html>
