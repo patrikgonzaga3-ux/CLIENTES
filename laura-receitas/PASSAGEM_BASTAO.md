@@ -33,3 +33,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: capas YouTube/Facebook refeitas no estilo da referência (tons quentes, rosto, cartões de comida). Aguardando OK. Scripts de geração fora do repo (scratchpad).
 - 10/12: capas e destaques aprovados. Passo 4 (Instagram) em andamento; ver identidade/INSTAGRAM_PASSO4.md.
 - 10/12: passo 4 feito, Instagram criado (confirmar @ final). Passo 5: página do Facebook.
+- 10/12: capa do YouTube refeita: tudo dentro da área segura (1546x423 central, x507-2053, y508-931).
