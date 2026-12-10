@@ -24,3 +24,8 @@ Sequência: oferta imediata · +1 h pergunta (doce ou jantar?) · +5 h dor "desa
 Sem "grátis" e sem prazo falso. Boas-vindas segue pausada.
 
 - 10/12: palavra RECEITA (singular) adicionada às automações de comentário e DM (OK do Patrik). Palavras agora: RECEITAS, RECEITA, SECAR, EU QUERO, SECAM.
+
+## 10/12 · Portão "Já segui" (comentário e DM)
+Comentário e DM agora entram no editor avançado: 1ª mensagem pede para seguir o perfil e traz o botão "Já segui ✅". Só no clique vem a oferta (R$ 19,90, link Greenn) e os 3 follow-ups (+1 h, +5 h, +14 h, esperas de 3600, 14400 e 32400 s).
+O botão não verifica o seguir de verdade (a Meta não deixa); confia no clique. Quem não clica não recebe a oferta. Story segue direto (sem portão).
+IDs de ramo: comentário `btn_1`; DM `ig_btn_0` (confirmado no get_flow).
