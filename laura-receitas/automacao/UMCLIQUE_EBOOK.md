@@ -22,3 +22,5 @@ As 3 automações ativas (comentário, DM, story) agora vendem "Receitas que Sec
 Checkout: https://payfast.greenn.com.br/123059/offer/riJmPB?sck=receitas-secam-ig&utm_source=receitas-secam-ig (o da página, com sck próprio do Instagram).
 Sequência: oferta imediata · +1 h pergunta (doce ou jantar?) · +5 h dor "desanda depois do jantar" + garantia · +14 a 15 h última chamada. Tudo dentro da janela de 24 h do Instagram (máx. 20 blocos por automação).
 Sem "grátis" e sem prazo falso. Boas-vindas segue pausada.
+
+- 10/12: palavra RECEITA (singular) adicionada às automações de comentário e DM (OK do Patrik). Palavras agora: RECEITAS, RECEITA, SECAR, EU QUERO, SECAM.
