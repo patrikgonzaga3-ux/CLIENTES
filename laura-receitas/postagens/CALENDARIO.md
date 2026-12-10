@@ -27,3 +27,6 @@ receita-pao-arroz-laura (1080x1920, 54 s) · legenda pede RECEITA · job fef8c15
 
 ## Segunda 14/12 · 12:00 (Fortaleza/Brasília), movido de hoje 18:00 a pedido do Patrik
 receita-cookies-grao-de-bico-laura (1080x1920, 39 s) · Instagram + TikTok + YouTube · job a02622e9110242c28c9c4f122f315c6b
+
+## Hoje 10/12 · 17:00 (Fortaleza/Brasília)
+receita-bananas-5-receitas-laura (1080x1920, 57 s) · Instagram + TikTok + YouTube · legenda pede SIM · job 32c4925fb9464accbb91ba7951f35956
