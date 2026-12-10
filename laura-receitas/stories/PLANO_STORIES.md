@@ -1,0 +1,44 @@
+# Plano de stories (3 por dia) · @receitasdalaurarosa
+
+Objetivo: fazer a pessoa (1) assistir o vídeo do feed, (2) responder/comentar a palavra e (3) clicar no link da bio.
+
+## Limites da ferramenta (Upload-Post)
+- Só Instagram (`media_type=STORIES`). Facebook não está conectado.
+- Story não leva legenda: o texto da chamada vai escrito DENTRO da imagem/vídeo.
+- Sem sticker de link, enquete ou "compartilhar post" pela API. Por isso o CTA é sempre: "Link na bio" + "Responde RECEITA".
+- Vídeo 9:16, até 60 s (usar trechos de 8 a 15 s). Dura 24 h.
+- Responder o story dispara a automação UMCLIQUE de story (oferta + 3 follow-ups).
+
+## 3 stories por dia
+| Hora | Tipo | O que mostra | CTA escrito no story |
+|---|---|---|---|
+| 09:00 | Teaser | Trecho de 8-12 s do vídeo que sai às 12h (o prato pronto, o "antes do forno") | "Receita nova hoje 12h 🍞 Ativa o lembrete" |
+| 15:00 | Prova | Imagem do prato ou trecho do vídeo já no ar | "Já viu o vídeo de hoje? Está no feed 👆 Responde RECEITA que eu te mando mais" |
+| 20:30 | Dor + oferta | Frase de dor ("Passa o dia certinha e desanda depois do jantar?") sobre foto de doce/receita | "Link na bio 👆 200 receitas · responde RECEITA" |
+
+Rodízio da semana: seg a dom trocam as receitas (do calendário de vídeos), a dor da noite alterna entre 3 frases.
+
+## Frases de dor (da página de vendas, sem promessa de corpo/saúde)
+1. "Passa o dia certinha e desanda depois do jantar?"
+2. "Já que comi, começo de novo na segunda."
+3. "Doce certo, pronto na hora que a vontade bate."
+
+## Produção
+1. Trecho: `ffmpeg` corta 8-12 s do vídeo original (já 1080x1920) e queima o texto do CTA (fonte grande, dentro da área segura: sem texto nos 250 px de cima e de baixo).
+2. Imagem: quadro do próprio vídeo ou imagem de comida do Gravyx, 1080x1920, com o texto por cima (PIL).
+3. Arquivos em `stories/AAAA-MM-DD/`. Nome: `HHh-tipo-receita.mp4|png`.
+4. Agendar no Upload-Post com `media_type=STORIES`, fuso America/Fortaleza. Vídeo: `POST /api/upload`; imagem: `POST /api/upload_photos`.
+
+## Rotina diária (skill laura-receitas-social)
+- Noite anterior ou manhã: gera os 3 stories do dia a partir do calendário e mostra ao Patrik; com o OK, agenda os 3.
+- Combinado: depois do OK da 1ª semana, a skill agenda a semana toda e o Patrik só olha.
+- Fila: conferir duplicata antes e limite de agendados do plano do Upload-Post.
+
+## Métricas (semana)
+- Respostas ao story (UMCLIQUE: contagem da automação de story) · visualizações e saídas dos stories (Gravyx/Upload-Post, quando existir) · comentários nos Reels · vendas com `sck=receitas-secam-ig`.
+- Critério do melhor story: mais respostas por visualização. Vendas só atribuídas com evidência.
+
+## Antes de começar (Patrik)
+1. Aprovar o modelo visual (fonte, cor, posição do texto) com 3 stories de teste.
+2. Confirmar que a automação de story continua mandando a oferta direto (hoje sem portão "Já segui").
+3. Dizer se quer Facebook stories (precisa conectar a página).
