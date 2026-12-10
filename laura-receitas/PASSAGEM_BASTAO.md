@@ -11,10 +11,10 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 ## 2. Contas (preencher conforme criar)
 | Rede | Nome | @ | Criada? | Conectada em |
 |---|---|---|---|---|
-| Instagram | Receitas da Laura Rosa | @receitasdalaurarosa (reserva @receitas.laurarosa) | sim (10/12) | Gravyx, UMCLIQUE |
-| TikTok | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
-| YouTube | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
-| Facebook | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool, UMCLIQUE |
+| Instagram | Receitas da Laura Rosa | @receitasdalaurarosa | sim (10/12) | Gravyx (id 17841466669347700), UMCLIQUE (canal 557577e6-9ba1-463b-a9c2-e33466724713), Upload-Post |
+| TikTok | Receitas da Laura Rosa | @receitasdalaurarosa | sim | Upload-Post |
+| YouTube | Receitas da Laura Rosa | @receitasdalaurarosa | sim | Upload-Post |
+| Facebook | Receitas da Laura Rosa | @receitasdalaurarosa | sim | (confirmar) |
 
 ## 3. Pendências do Patrik
 - Criar as 4 contas (e-mail e telefone dele) e passar os @.
@@ -36,3 +36,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: capa do YouTube refeita: tudo dentro da área segura (1546x423 central, x507-2053, y508-931).
 - 10/12: passo 5 (Facebook) feito pelo Patrik. Passo 6: roteiro do canal em identidade/YOUTUBE_PASSO6.md.
 - 10/12: passo 6 (YouTube) feito pelo Patrik. Passo 7: TikTok, roteiro em identidade/TIKTOK_PASSO7.md.
+- 10/12: passo 8 feito. Postagem de TikTok e YouTube sai pelo Upload-Post (não Metricool); Instagram também conectado no Gravyx e na UMCLIQUE (conferido). Próximo: passo 9, automação de DM (falta link do ebook e palavra-chave).
