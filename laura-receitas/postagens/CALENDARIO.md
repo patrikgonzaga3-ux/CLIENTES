@@ -24,3 +24,6 @@ receita-pao-arroz-laura (1080x1920, 54 s) · legenda pede RECEITA · job fef8c15
 - Instagram: https://www.instagram.com/reel/DgxtPFRBxPN/
 - TikTok: https://www.tiktok.com/@receitas.da.laura1/video/7717730806793293074
 - YouTube: https://www.youtube.com/watch?v=4K_yj1_3lnQ
+
+## Hoje 10/12 · 18:00 (Fortaleza/Brasília)
+receita-cookies-grao-de-bico-laura (1080x1920, 39 s) · Instagram + TikTok + YouTube · job a02622e9110242c28c9c4f122f315c6b

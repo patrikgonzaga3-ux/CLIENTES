@@ -47,3 +47,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: portão "Já segui" montado no comentário e na DM (UMCLIQUE). Falta teste real: comentar RECEITA num post e mandar DM de outra conta.
 - 10/12: Patrik testou o portão "Já segui" (comentário e DM): funcionou. Plano de 12 passos concluído. Próximos: vídeos novos a partir de 14/12, Facebook no Upload-Post, nome do TikTok, brownie/chocotone em 1080p.
 - 10/12: pão de arroz publicado na hora nas 3 redes (links em postagens/CALENDARIO.md). Skill laura-receitas-social criada e usada pela 1ª vez.
+- 10/12: cookies de grão de bico agendados para hoje 18:00 (job a02622e9...). Vídeo pede comentar "sim": palavra SIM não está nas automações (aguarda OK do Patrik).
