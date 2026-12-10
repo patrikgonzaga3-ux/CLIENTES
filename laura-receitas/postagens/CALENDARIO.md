@@ -1,0 +1,17 @@
+# Calendário de postagens (agendado no Upload-Post, perfil ReceitasLaurarosa)
+
+2 vídeos por dia · 12:00 e 19:00 (America/Sao_Paulo) · Instagram Reels + TikTok + YouTube Shorts.
+Legenda padrão: título da receita + "Comenta RECEITAS que eu te mando o ebook no Direct 💌 (me segue pra mensagem chegar certinho!)" + hashtags.
+Sem número, sem promessa de corpo/saúde (BRAND.md). Automação de comentário (RECEITAS, SECAR, EU QUERO, SECAM) responde e manda o ebook.
+
+| Data | Hora | Vídeo | job_id |
+|---|---|---|---|
+| 11/12 | 12:00 | receita-paezinhos-cenoura-laura-v4 | 6a14b1a6796c490ea60a8fb16bcb16ee |
+| 11/12 | 19:00 | reel-pudim-maca-laura | 329d0592241f4aeaa8af51abe768d2a6 |
+| 12/12 | 12:00 | brownie-iogurte-grego-laura | de64258e2bf6495ea038326c39c03923 |
+| 12/12 | 19:00 | chocotone-fit-laura_720p_v2 | 0c45465f24dd4958935c55c77dfc047d |
+
+## Segurados (decisão do Patrik)
+- gelato-cafe-laura: fala "empurrãozinho no intestino" e "segurar o inchaço" (promessa médica).
+- receita-sorvete-banana-laura: fala "sem subir o açúcar no sangue" e "barriga trincada".
+- Fora: receita-lado-a-lado (comparação interna, não é 9:16) e lipo-sem-agulha (anúncio do Efeito Lipo).
