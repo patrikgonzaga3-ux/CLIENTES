@@ -11,13 +11,12 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 ## 2. Contas (preencher conforme criar)
 | Rede | Nome | @ | Criada? | Conectada em |
 |---|---|---|---|---|
-| Instagram | (definir) | (definir) | não | Gravyx, UMCLIQUE |
-| TikTok | (definir) | (definir) | não | Metricool |
-| YouTube | (definir) | (definir) | não | Metricool |
-| Facebook | (definir) | (definir) | não | Metricool, UMCLIQUE |
+| Instagram | Receitas da Laura Rosa | @receitasdalaurarosa (reserva @receitas.laurarosa) | não | Gravyx, UMCLIQUE |
+| TikTok | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
+| YouTube | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool |
+| Facebook | Receitas da Laura Rosa | @receitasdalaurarosa | não | Metricool, UMCLIQUE |
 
 ## 3. Pendências do Patrik
-- Escolher nome e @ (opções em `identidade/NOMES_E_BIOS.md`).
 - Criar as 4 contas (e-mail e telefone dele) e passar os @.
 - Link do ebook e o que a pessoa recebe ao comentar ou mandar DM.
 
@@ -28,3 +27,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 
 ## 5. Diário
 - 10/12: pasta criada, plano e rascunhos de bio.
+- 10/12: passo 1 feito. Nome "Receitas da Laura Rosa", @receitasdalaurarosa nas 4 redes (disponibilidade a conferir na criação).
