@@ -50,3 +50,29 @@ Rodízio da semana: seg a dom trocam as receitas (do calendário de vídeos), a 
 | 10/12 20:30 | cookie_story.png (dor + cookies) | cb5b1cafbb654e11bbc32290d57e5207 |
 | 11/12 09:00 | choco_story.png (oferta, 200 receitas) | b225dacc85e24a8b8b93cc57179bd486 |
 Layout: título e CTA empilhados no meio-baixo (rosto livre; nada nos 250 px de cima nem nos 340 de baixo). Fonte Inter ExtraBold.
+
+## Semana 11 a 17/12 (3 por dia, 09:00 / 15:00 / 20:30 Fortaleza)
+Arquivos em `stories/semana-11-17-dez/`. Teaser às 09h (vídeo das 19h), prova às 15h (vídeo das 12h), dor + link na bio às 20h30. Dia 11 às 09:00 é o choco_story já agendado.
+
+| Dia | Hora | job_id |
+|---|---|---|
+| 11/12 | 15:00 | e8a589eb676942daa33d3e1f7a47c684 |
+| 11/12 | 20:30 | d4a3ddbfe37b4a9fb7f6f5a869f10804 |
+| 12/12 | 09:00 | 0718dcea8bdb49c5b13a46d876c44e30 |
+| 12/12 | 15:00 | f9f3e025401f42c881af1ef410910c82 |
+| 12/12 | 20:30 | e7bf8d985c96436a9295093ebea9de1c |
+| 13/12 | 09:00 | d1bc9fb7d47a4d6ba240d9b36e754ea8 |
+| 13/12 | 15:00 | dd6923b946fd482f9bc5a46fb864f947 |
+| 13/12 | 20:30 | fc5dafee4004477fbfcdc389e7f7d989 |
+| 14/12 | 09:00 | bccaeb0ae90f43d19b3ac3ff1f0ed25f |
+| 14/12 | 15:00 | 3ffff4ba8e2e4910b8eb5c9573efc43f |
+| 14/12 | 20:30 | 205bf2bd28284f68b2a94270c6659cee |
+| 15/12 | 09:00 | ca01474ed75a4c3e94bd873c542cd999 |
+| 15/12 | 15:00 | 42380fe214114c04859d6984b9fd3321 |
+| 15/12 | 20:30 | 4155e74993d24ccbbfb9b78c64fa0be4 |
+| 16/12 | 09:00 | 249b0aec5f6d409482f28c94030e6a2f |
+| 16/12 | 15:00 | 50efcf8ec2324b6f8cf7b4d803bfbe8b |
+| 16/12 | 20:30 | 7598982d9553442ab3295ccfea01519b |
+| 17/12 | 09:00 | c4f14e04364a492fb92bd810a26c92fb |
+| 17/12 | 15:00 | 736f9e99fe6f4c5aae5a99a335953588 |
+| 17/12 | 20:30 | b4dbd6a03f484339a053199504ad8122 |
