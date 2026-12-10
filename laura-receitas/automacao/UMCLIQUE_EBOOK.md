@@ -16,3 +16,9 @@ Sequência (comentário e DM): link na hora, +45 s pergunta DOCE/LANCHE/SOBREMES
 Story: link na hora, +1 h follow-up.
 Novo seguidor: o Instagram não envia evento de seguidor novo, então não há automação para isso.
 Follow-up de dias (regras da UMCLIQUE) só existe para WhatsApp, não para Instagram.
+
+## 10/12 · Funil de venda (pedido do Patrik)
+As 3 automações ativas (comentário, DM, story) agora vendem "Receitas que Secam" (200 receitas, R$ 19,90 à vista, 7 dias de garantia, preço conferido na página).
+Checkout: https://payfast.greenn.com.br/123059/offer/riJmPB?sck=receitas-secam-ig&utm_source=receitas-secam-ig (o da página, com sck próprio do Instagram).
+Sequência: oferta imediata · +1 h pergunta (doce ou jantar?) · +5 h dor "desanda depois do jantar" + garantia · +14 a 15 h última chamada. Tudo dentro da janela de 24 h do Instagram (máx. 20 blocos por automação).
+Sem "grátis" e sem prazo falso. Boas-vindas segue pausada.
