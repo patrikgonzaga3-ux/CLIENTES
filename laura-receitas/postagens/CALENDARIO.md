@@ -11,7 +11,7 @@ Sem número, sem promessa de corpo/saúde (BRAND.md). Automação de comentário
 | 12/12 | 12:00 | brownie-iogurte-grego-laura | de64258e2bf6495ea038326c39c03923 |
 | 12/12 | 19:00 | chocotone-fit-laura_720p_v2 | 0c45465f24dd4958935c55c77dfc047d |
 | 13/12 | 12:00 | receita-sorvete-banana-laura | (ver Upload-Post) |
-| 13/12 | 19:00 | gelato-cafe-laura_720p | (ver Upload-Post) |
+| 13/12 | 19:00 | receita-gelato-cafe-laura (1080p, versão nova) | 3abfd8720e224485911b55fbac296de5 |
 
 ## Antes segurados, liberados pelo Patrik (10/12)
 - gelato-cafe-laura: fala "empurrãozinho no intestino" e "segurar o inchaço" (promessa médica).
