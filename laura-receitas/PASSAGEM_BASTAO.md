@@ -38,3 +38,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: passo 6 (YouTube) feito pelo Patrik. Passo 7: TikTok, roteiro em identidade/TIKTOK_PASSO7.md.
 - 10/12: passo 8 feito. Postagem de TikTok e YouTube sai pelo Upload-Post (não Metricool); Instagram também conectado no Gravyx e na UMCLIQUE (conferido). Próximo: passo 9, automação de DM (falta link do ebook e palavra-chave).
 - 10/12: passo 9: 2 automações criadas PAUSADAS na UMCLIQUE (ver automacao/UMCLIQUE_EBOOK.md). Falta OK do Patrik para ligar.
+- 10/12: passo 9 concluído. 2 automações de DM ATIVAS (OK do Patrik), mensagens sem a palavra 'grátis'. Próximo: passo 10, revisão geral.
