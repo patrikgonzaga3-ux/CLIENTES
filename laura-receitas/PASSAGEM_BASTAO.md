@@ -1,0 +1,30 @@
+# Laura Receitas · cérebro do projeto
+
+Cliente novo (10/12/2026): perfis do zero para a linha de **receitas** da Laura Rosa.
+Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mexe neles.
+
+## 1. Regras
+- Promessa segura (BRAND.md do corpo-feliz-agente): sem peso/quilos, sem prazo, sem antes e depois, sem promessa médica.
+- Copy pelo método do Ladeira; dizer a técnica usada. Não inventar número nem depoimento.
+- Nada é criado, ligado ou postado sem o OK do Patrik.
+
+## 2. Contas (preencher conforme criar)
+| Rede | Nome | @ | Criada? | Conectada em |
+|---|---|---|---|---|
+| Instagram | (definir) | (definir) | não | Gravyx, UMCLIQUE |
+| TikTok | (definir) | (definir) | não | Metricool |
+| YouTube | (definir) | (definir) | não | Metricool |
+| Facebook | (definir) | (definir) | não | Metricool, UMCLIQUE |
+
+## 3. Pendências do Patrik
+- Escolher nome e @ (opções em `identidade/NOMES_E_BIOS.md`).
+- Criar as 4 contas (e-mail e telefone dele) e passar os @.
+- Link do ebook e o que a pessoa recebe ao comentar ou mandar DM.
+
+## 4. Pendências do Claude
+- Foto de perfil e banners (`banners/`), depois da escolha do nome.
+- Automação de DM na UMCLIQUE (depois de conectar o Instagram).
+- Calendário de postagem (`postagens/`), Gravyx para Instagram e Metricool para as outras.
+
+## 5. Diário
+- 10/12: pasta criada, plano e rascunhos de bio.

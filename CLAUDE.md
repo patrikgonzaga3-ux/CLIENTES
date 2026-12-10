@@ -63,3 +63,7 @@ O domínio da Michele está na TurboCloud. A página do Desafio fica dentro do s
 
 ## Passagem de bastão
 **Antes de qualquer resposta sobre a Michele, leia `michele-salla/PASSAGEM_BASTAO.md` (o cérebro do projeto):** contas e IDs, pixel 991344998762063 com evento de conversão **Compra**, receita de campanha, o que o painel mostra e pendências. Ao fim de cada conversa, atualize as seções 7 (pendências) e 8 (diário) e faça commit/push.
+
+## Laura Receitas (cliente novo, 10/12/2026)
+Perfis do zero (Instagram, TikTok, YouTube, Facebook) da linha de receitas da Laura Rosa. Pasta `laura-receitas/`.
+**Antes de responder sobre ele, leia `laura-receitas/PASSAGEM_BASTAO.md`.** Separado dos perfis existentes. Mesmas regras: nada vai ao ar sem o OK do Patrik; promessa segura (BRAND.md).
