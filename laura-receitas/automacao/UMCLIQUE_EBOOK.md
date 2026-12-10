@@ -29,3 +29,5 @@ Sem "grátis" e sem prazo falso. Boas-vindas segue pausada.
 Comentário e DM agora entram no editor avançado: 1ª mensagem pede para seguir o perfil e traz o botão "Já segui ✅". Só no clique vem a oferta (R$ 19,90, link Greenn) e os 3 follow-ups (+1 h, +5 h, +14 h, esperas de 3600, 14400 e 32400 s).
 O botão não verifica o seguir de verdade (a Meta não deixa); confia no clique. Quem não clica não recebe a oferta. Story segue direto (sem portão).
 IDs de ramo: comentário `btn_1`; DM `ig_btn_0` (confirmado no get_flow).
+
+- 10/12: palavra QUERO adicionada (comentário e DM), por causa do vídeo do pão de arroz. Palavras: RECEITAS, RECEITA, SECAR, EU QUERO, QUERO, SECAM.
