@@ -76,3 +76,6 @@ Arquivos em `stories/semana-11-17-dez/`. Teaser às 09h (vídeo das 19h), prova 
 | 17/12 | 09:00 | c4f14e04364a492fb92bd810a26c92fb |
 | 17/12 | 15:00 | 736f9e99fe6f4c5aae5a99a335953588 |
 | 17/12 | 20:30 | b4dbd6a03f484339a053199504ad8122 |
+
+## Horários atuais (11/12): story 1 h depois de cada vídeo
+Vídeos 06:00 / 12:00 / 18:00 → stories 07:00 / 13:00 / 19:00 (Fortaleza), 11 a 17/12. 11 a 13/12: story 07h e 13h = "já está no feed" do vídeo anterior; 19h = dor + link na bio. 14 a 17/12 seguem o rodízio sem vídeo novo.

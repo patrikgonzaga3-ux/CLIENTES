@@ -54,3 +54,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: semana de stories (11 a 17/12, 3 por dia) agendada, 20 stories novos. Ver stories/PLANO_STORIES.md. Depois de 17/12 precisa de nova rodada.
 - 11/12: vídeos reagendados para 3 por dia (12h/16h/19h) de 11 a 13/12; 3 stories de 09h refeitos para bater com a nova ordem. Faltam vídeos a partir de 14/12.
 - 11/12: horários dos vídeos trocados para 06h/12h/18h; 2 stories de 09h refeitos.
+- 11/12: stories movidos para 1 h depois dos vídeos (07h/13h/19h), 11 a 17/12. Story "200 receitas" (chocotone) foi para 13/12 13h.
