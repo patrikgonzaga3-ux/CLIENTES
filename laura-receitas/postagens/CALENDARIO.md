@@ -44,3 +44,12 @@ receita-bananas-5-receitas-laura (1080x1920, 57 s) · Instagram + TikTok + YouTu
 | 13/12 | 12:00 | Cookies de grão de bico |
 
 Já publicados: pão de arroz e 5 receitas de banana (10/12). Stories reajustados: 12/12, 13/12 e 14/12 às 09:00 (textos novos). 8 vídeos por 3 dias: depois de 13/12 faltam vídeos.
+
+
+## Calendário de vídeos atual (11/12, 3 por dia: 06:00 / 12:00 / 18:00, Fortaleza)
+| Data | 06:00 | 12:00 | 18:00 |
+|---|---|---|---|
+| Sex 11/12 | Pãezinhos de cenoura | Brownie de iogurte grego | Pudim de maçã |
+| Sáb 12/12 | Chocotone fit | Sorvete de banana | Gelato de café |
+| Dom 13/12 | Cookies de grão de bico | livre | livre |
+Stories de 09:00 refeitos: 12/12 (sorvete de banana às 12h) e 13/12 (cookies já no feed). 14/12 09:00 (gelato) segue igual.
