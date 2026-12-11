@@ -55,3 +55,7 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 11/12: vídeos reagendados para 3 por dia (12h/16h/19h) de 11 a 13/12; 3 stories de 09h refeitos para bater com a nova ordem. Faltam vídeos a partir de 14/12.
 - 11/12: horários dos vídeos trocados para 06h/12h/18h; 2 stories de 09h refeitos.
 - 11/12: stories movidos para 1 h depois dos vídeos (07h/13h/19h), 11 a 17/12. Story "200 receitas" (chocotone) foi para 13/12 13h.
+
+- 11/12 (tarde): agendados no Upload-Post (IG+TikTok+YouTube): sobremesa fit de Natal em taça → 13/12 12:00 (job cea179db…); bombons de avelã e tâmara → 13/12 18:00 (job 8196d01f…). Fila: 11/12 18h pudim · 12/12 06h chocotone, 12h sorvete de banana, 18h gelato · 13/12 06h cookies, 12h natal, 18h bombons.
+- SEGURADO: `receita-5-combinacoes-7-dias-laura.mp4` (fala promete barriga secar/corpo tonificar em 7 dias; contra BRAND.md). Espera decisão do Patrik.
+- AVISO DO PATRIK (11/12): as receitas agora são um APP (não mais o ebook "Receitas que Secam"). PENDENTE: nome do app, link, preço e garantia para atualizar funil UMCLIQUE (oferta, follow-ups, checkout) e CTA. Legendas novas não citam ebook. Nada de oferta/link muda sem aprovação dele.
