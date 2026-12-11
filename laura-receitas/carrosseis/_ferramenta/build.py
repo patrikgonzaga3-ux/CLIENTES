@@ -7,6 +7,7 @@ def F(p,s): return ImageFont.truetype(p,s)
 items=json.load(open(SP+'cs/items.json')); new=json.load(open(SP+'new1.json'))
 def raw(src):
     k,i=src
+    if k=='g': return Image.open(SP+f'car3/g_{i}.png').convert('RGB')
     r=items[i][0] if k=='a' else new[i][0]
     fn=SP+'car3/raw_'+re.search(r'([0-9a-f]{8})-',r).group(1)+'.png'
     if not os.path.exists(fn): urllib.request.urlretrieve(r,fn)

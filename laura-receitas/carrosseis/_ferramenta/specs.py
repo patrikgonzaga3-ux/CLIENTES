@@ -39,3 +39,18 @@ R['paezinhos']=dict(tag='COM CENOURA',title=['Pãezinhos','de cenoura'],sub='aze
  (('a',25),'Chia e fermento','1 colher de sopa de chia e 1 de fermento.',.5),
  (('a',28),'Modele','Com as mãos untadas de azeite, faça as bolinhas na forma.',.5),
  (('a',33),'Forno','Leve ao forno até dourar.',.5)])
+
+R['brownie']=dict(tag='COM IOGURTE GREGO',title=['Brownie de','iogurte grego'],sub='cacau puro + mel + 1 ovo',
+ cover=('g',0),cover_cy=.5,cta=('g',5),cta_cy=.2,cta_foot='Salva pra fazer e me segue pra mensagem chegar',
+ ing=[('',"iogurte grego · cacau puro · fio de mel · 1 ovo")],ing_note='Medidas exatas eu mando no Direct',
+ steps=[(('g',1),'Iogurte e cacau','Iogurte grego com cacau puro na tigela.',.5),
+ (('g',2),'Mel e ovo','Um fio de mel e 1 ovo. Misture bem.',.5),
+ (('g',3),'Forminhas','Distribua a massa nas forminhas.',.5),
+ (('g',4),'Forno','Forno a 160 °C por 25 minutos.',.4)])
+R['pudim']=dict(tag='3 INGREDIENTES',title=['Pudim de maçã'],sub='liquidificador + air fryer',
+ cover=('g',6),cover_cy=.5,cta=('g',11),cta_cy=.3,cta_foot='Salva pra fazer e me segue pra mensagem chegar',
+ ing=[('',"1 maçã em pedaços · 1 ovo · 2 colheres de iogurte grego")],
+ steps=[(('g',7),'Tudo no liquidificador','A maçã em pedaços, o ovo e o iogurte grego.',.5),
+ (('g',8),'Bata','Bata até ficar uma mistura lisa.',.5),
+ (('g',9),'Potinhos','Coloque nos potinhos.',.5),
+ (('g',10),'Air fryer','Leve à air fryer ou ao micro-ondas.',.5)])
