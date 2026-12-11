@@ -30,3 +30,17 @@ receita-cookies-grao-de-bico-laura (1080x1920, 39 s) · Instagram + TikTok + You
 
 ## Hoje 10/12 · 17:00 (Fortaleza/Brasília)
 receita-bananas-5-receitas-laura (1080x1920, 57 s) · Instagram + TikTok + YouTube · legenda pede SIM · job 32c4925fb9464accbb91ba7951f35956
+
+
+## Calendário atual de vídeos (11/12, 3 por dia: 12:00 / 16:00 / 19:00, Fortaleza)
+| Data | Hora | Vídeo |
+|---|---|---|
+| 11/12 | 12:00 | Pãezinhos de cenoura |
+| 11/12 | 16:00 | Brownie de iogurte grego |
+| 11/12 | 19:00 | Pudim de maçã |
+| 12/12 | 12:00 | Chocotone fit |
+| 12/12 | 16:00 | Sorvete de banana |
+| 12/12 | 19:00 | Gelato de café |
+| 13/12 | 12:00 | Cookies de grão de bico |
+
+Já publicados: pão de arroz e 5 receitas de banana (10/12). Stories reajustados: 12/12, 13/12 e 14/12 às 09:00 (textos novos). 8 vídeos por 3 dias: depois de 13/12 faltam vídeos.

@@ -52,3 +52,4 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 10/12: vídeo 5 receitas com banana madura agendado hoje 17:00 (job 32c4925f...).
 - 10/12: 3 primeiros stories agendados (imagens do Higgsfield, texto por cima). Ver stories/PLANO_STORIES.md.
 - 10/12: semana de stories (11 a 17/12, 3 por dia) agendada, 20 stories novos. Ver stories/PLANO_STORIES.md. Depois de 17/12 precisa de nova rodada.
+- 11/12: vídeos reagendados para 3 por dia (12h/16h/19h) de 11 a 13/12; 3 stories de 09h refeitos para bater com a nova ordem. Faltam vídeos a partir de 14/12.
