@@ -79,3 +79,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 12/12: vídeo do app (app-receitas-que-secam-laura.mp4, 51,6 s, 400 receitas/100 planos) agendado HOJE 12:00 em IG+TikTok+YouTube+Facebook (job 47458bf7…). O sorvete de banana (que era hoje 12:00) foi movido para 14/12 18:00 (jobs 72f8ac30… IG/TikTok/YouTube e a89bb7f4… Facebook). Sequência 14/12: 06h 5 combinações · 12h pudim de pão · 18h sorvete de banana.
 
 - 12/12: story do sorvete de banana (12/12 13:00, job dd6923b9) trocado por story do app (app_story_7: 400 receitas · R$ 37 · link na bio), job 77a91740, IG story 13:00.
+
+- 12/12: vídeo pizza/burguer/mousse (Drive 1Sh9mC2t…) agendado 15/12 06:00, IG+TikTok+YT+FB, job 7eeeecf0. Vídeo diz 'mini Receitas que secam' e 400 receitas (ok). Último vídeo na fila agora: 15/12 06h; falta vídeo 15/12 12h em diante.
