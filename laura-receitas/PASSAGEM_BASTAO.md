@@ -83,3 +83,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 12/12: vídeo pizza/burguer/mousse (Drive 1Sh9mC2t…) agendado 15/12 06:00, IG+TikTok+YT+FB, job 7eeeecf0. Vídeo diz 'mini Receitas que secam' e 400 receitas (ok). Último vídeo na fila agora: 15/12 06h; falta vídeo 15/12 12h em diante.
 
 - 13/12: Patrik pediu 1 reels + 1 carrossel por dia + stories. Vídeos movidos p/ 18:00: 5 combinações 14/12, pudim de pão 15/12, sorvete 16/12, pizza 17/12 (bombons hoje 18h). Carrosséis 09h 14–18/12. Falta vídeo p/ 18/12 18h.
+
+- 13/12: vídeo bombons movido de 13/12 18h p/ 18/12 18h (IG/TT/YT + FB). Agora 1 reel/dia 14–18/12, sem lacuna.
