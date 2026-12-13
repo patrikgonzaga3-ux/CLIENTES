@@ -87,3 +87,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 13/12: vídeo bombons movido de 13/12 18h p/ 18/12 18h (IG/TT/YT + FB). Agora 1 reel/dia 14–18/12, sem lacuna.
 
 - 13/12: stories 18/12 (07h bombons teaser, 13h pudim de maçã, 19h bombons) + story do app todo dia 14–18/12 às 16:00 (app_story_2..6 com rodapé '400 receitas · R$ 37 · link na bio'). Arte em stories/semana-14-18-dez/ (_gerar.py). Agora 4 stories/dia 14–18/12.
+
+- 13/12: 7 stories 'enquete' A/B (Se pudesse escolher UM hoje) 14–20/12 às 10:30, IG. Arte em stories/enquetes/ (_gerar.py). Resposta A/B cai na automação de story 8f45ab57 (filtro 'qualquer resposta', ativa). Enquete clicável não dá pela API.
