@@ -85,3 +85,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 13/12: Patrik pediu 1 reels + 1 carrossel por dia + stories. Vídeos movidos p/ 18:00: 5 combinações 14/12, pudim de pão 15/12, sorvete 16/12, pizza 17/12 (bombons hoje 18h). Carrosséis 09h 14–18/12. Falta vídeo p/ 18/12 18h.
 
 - 13/12: vídeo bombons movido de 13/12 18h p/ 18/12 18h (IG/TT/YT + FB). Agora 1 reel/dia 14–18/12, sem lacuna.
+
+- 13/12: stories 18/12 (07h bombons teaser, 13h pudim de maçã, 19h bombons) + story do app todo dia 14–18/12 às 16:00 (app_story_2..6 com rodapé '400 receitas · R$ 37 · link na bio'). Arte em stories/semana-14-18-dez/ (_gerar.py). Agora 4 stories/dia 14–18/12.
