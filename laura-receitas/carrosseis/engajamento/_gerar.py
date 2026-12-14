@@ -63,3 +63,6 @@ salvar('22',[capa('dicas-gravyx/23/foto0.png',['Qual receita','salgada você','q
 salvar('23',[capa('dicas-serie/18/foto0.png',['Marca quem','vai cozinhar','com você'],'na ceia de Natal',0,N),
  cta('dicas-serie/18/foto1.png',['Marca nos','comentários','quem faria a','receita com você'],['Salva pra montar o cardápio juntas(os).'],1,N),
  cta('dicas-serie/18/foto0.png',['Mais ideias no','app Receitas','da Laura'],['400 receitas · fit · proteicas','porção em kcal · link na bio'],2,N)])
+salvar('24',[capa('dicas-gravyx/24/foto0.png',['Ceia fit:','qual prato','entra na sua?'],'Comenta A ou B',0,N),
+ versus('Comenta A ou B',('dicas-gravyx/24/foto2.png','Purê de couve-flor','A'),('dicas-gravyx/24/foto3.png','Salada colorida','B'),1,N),
+ cta('dicas-gravyx/24/foto0.png',['Comenta A ou B','e conta o porquê'],['No app Receitas da Laura tem receitas fit,','proteicas e com a porção em kcal · link na bio'],2,N)])
