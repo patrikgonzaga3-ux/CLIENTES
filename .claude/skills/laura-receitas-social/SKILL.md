@@ -100,3 +100,6 @@ Quando ele chamar a skill com link do Drive ou "vídeo novo", faça nesta ordem:
 - Stories de pedido (`stories/pedidos/`): "Responde esse story com a receita que você quer" (cai na automação de story).
 - Pesquisa feita (14/12): carrossel lidera engajamento orgânico no Instagram (Social Insider, Metricool); 7 a 10 slides e capa forte ajudam; salvamento pesa mais que curtida (fonte de blog, não oficial); não achei dado confiável sobre enquete "qual receita você quer". Medir no próprio painel: comparar posts de pedido x posts de venda.
 - Fotos: Gravyx (`gerar_imagem`, gpt_2_6, 4:5, 1K, medium, 110 créditos) ou Higgsfield (1 crédito, 9:16). Reaproveitar fotos já geradas (dicas-serie, dicas-gravyx) custa zero.
+
+## Stories: só depois de analisar (Patrik, 14/12)
+Não agendar stories futuros de antemão. Espere os posts saírem, analise o que funcionou (alcance, salvamentos, comentários, respostas) e faça os stories a partir disso.
