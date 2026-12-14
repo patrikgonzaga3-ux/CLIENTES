@@ -93,3 +93,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 14/12: carrossel de teste 'dicas-natal' (7 slides, modelo do post @spadagikanutri) em carrosseis/dicas-natal/ + LEGENDA.md. NÃO agendado: aguarda OK do Patrik. Se aprovar: série diária de dicas (1 carrossel/dia no lugar/além do atual).
 
 - 14/12: carrossel dicas Natal POSTADO agora (job 6e14f127, IG+TT+FB). Série diária 'dicas' agendada 15–20/12 às 12:00 (IG+TT / FB separado): café da manhã, lanche da tarde, sobremesas de Natal, prato da ceia, sobras da ceia, marmitas. Arte em carrosseis/dicas-serie/ (_gerar.py, legendas.json). 30 fotos Higgsfield (30 créditos). Faltam dicas p/ 21/12+.
+
+- 14/12: teste Gravyx: carrossel 'Mesa de Ano Novo' (carrosseis/dicas-gravyx/21), 5 fotos gpt_2_6 4:5 1K medium = 550 créditos Gravyx (saldo 55.653 antes). Comparativo em carrosseis/comparativo_higgsfield_gravyx.jpg. NÃO agendado.
