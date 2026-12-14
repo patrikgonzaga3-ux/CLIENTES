@@ -91,3 +91,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 13/12: 7 stories 'enquete' A/B (Se pudesse escolher UM hoje) 14–20/12 às 10:30, IG. Arte em stories/enquetes/ (_gerar.py). Resposta A/B cai na automação de story 8f45ab57 (filtro 'qualquer resposta', ativa). Enquete clicável não dá pela API.
 
 - 14/12: carrossel de teste 'dicas-natal' (7 slides, modelo do post @spadagikanutri) em carrosseis/dicas-natal/ + LEGENDA.md. NÃO agendado: aguarda OK do Patrik. Se aprovar: série diária de dicas (1 carrossel/dia no lugar/além do atual).
+
+- 14/12: carrossel dicas Natal POSTADO agora (job 6e14f127, IG+TT+FB). Série diária 'dicas' agendada 15–20/12 às 12:00 (IG+TT / FB separado): café da manhã, lanche da tarde, sobremesas de Natal, prato da ceia, sobras da ceia, marmitas. Arte em carrosseis/dicas-serie/ (_gerar.py, legendas.json). 30 fotos Higgsfield (30 créditos). Faltam dicas p/ 21/12+.
