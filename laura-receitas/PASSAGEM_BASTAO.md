@@ -95,3 +95,5 @@ Separado dos perfis existentes (@laurarosapersonal e Corpo Feliz). Nada aqui mex
 - 14/12: carrossel dicas Natal POSTADO agora (job 6e14f127, IG+TT+FB). Série diária 'dicas' agendada 15–20/12 às 12:00 (IG+TT / FB separado): café da manhã, lanche da tarde, sobremesas de Natal, prato da ceia, sobras da ceia, marmitas. Arte em carrosseis/dicas-serie/ (_gerar.py, legendas.json). 30 fotos Higgsfield (30 créditos). Faltam dicas p/ 21/12+.
 
 - 14/12: teste Gravyx: carrossel 'Mesa de Ano Novo' (carrosseis/dicas-gravyx/21), 5 fotos gpt_2_6 4:5 1K medium = 550 créditos Gravyx (saldo 55.653 antes). Comparativo em carrosseis/comparativo_higgsfield_gravyx.jpg. NÃO agendado.
+
+- 14/12: série dicas continua com GRAVYX (mais barato em créditos/4:5 nativo): 21/12 Mesa de Ano Novo, 22/12 Jantares rápidos, 23/12 Saladas que viram refeição, 12:00 (IG+TT / FB). Fotos gpt_2_6 4:5 1K medium, 110 créditos cada. Arte em carrosseis/dicas-gravyx/. Falta 24/12+. Depois de 23/12 continuar 1/dia.
