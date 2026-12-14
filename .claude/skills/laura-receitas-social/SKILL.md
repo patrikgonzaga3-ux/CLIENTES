@@ -92,3 +92,11 @@ Quando ele chamar a skill com link do Drive ou "vídeo novo", faça nesta ordem:
 7. Editar legenda de job agendado: `PATCH /api/uploadposts/schedule/<job_id>` com `{"title":..., "caption":...}`. Mudar só `title` ZERA a legenda: mande os dois. Não dá para trocar plataformas de job existente (crie um job só do Facebook no mesmo horário).
 8. Registrar em `PASSAGEM_BASTAO.md` e `postagens/CALENDARIO.md`, commit e push na branch `claude/funny-darwin-l3s7m0` (sem PR).
 9. Métricas: `GET /api/analytics/ReceitasLaurarosa?platforms=instagram,tiktok,youtube`, por post `GET /api/uploadposts/post-analytics/<request_id>`; TikTok costuma vir zerado; Facebook exige `page_id`.
+
+## Estratégia de conteúdo (Patrik, 14/12): engajamento + app, não só Natal nem só venda
+- Sempre citar o app Receitas da Laura: receitas **fit**, receitas **proteicas** e **porção em kcal** (fato do produto, confirmado pelo Patrik; nunca inventar o número de kcal de uma receita).
+- Mistura diária de carrosséis: 09h (receita passo a passo OU carrossel de engajamento), 12h (dicas por tema, não só Natal). Reels 18h. Stories 07h/10h30/13h/16h(app)/19h.
+- Formatos de engajamento (em `laura-receitas/carrosseis/engajamento/_gerar.py`): **Pedido** ("comenta o número da receita que você quer", grid de 6), **Versus** ("comenta A ou B"), **Salva** (lista de 5 ideias), **Marca alguém**. Último slide sempre cita o app.
+- Stories de pedido (`stories/pedidos/`): "Responde esse story com a receita que você quer" (cai na automação de story).
+- Pesquisa feita (14/12): carrossel lidera engajamento orgânico no Instagram (Social Insider, Metricool); 7 a 10 slides e capa forte ajudam; salvamento pesa mais que curtida (fonte de blog, não oficial); não achei dado confiável sobre enquete "qual receita você quer". Medir no próprio painel: comparar posts de pedido x posts de venda.
+- Fotos: Gravyx (`gerar_imagem`, gpt_2_6, 4:5, 1K, medium, 110 créditos) ou Higgsfield (1 crédito, 9:16). Reaproveitar fotos já geradas (dicas-serie, dicas-gravyx) custa zero.
