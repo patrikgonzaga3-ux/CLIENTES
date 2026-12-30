@@ -103,3 +103,6 @@ Quando ele chamar a skill com link do Drive ou "vídeo novo", faça nesta ordem:
 
 ## Stories: só depois de analisar (Patrik, 14/12)
 Não agendar stories futuros de antemão. Espere os posts saírem, analise o que funcionou (alcance, salvamentos, comentários, respostas) e faça os stories a partir disso.
+
+## Carrossel só de vídeo programado (Patrik, 30/12)
+Carrossel só existe como companheiro de um vídeo (reel) que já está programado: o carrossel é da mesma receita do vídeo. Sem vídeo programado, sem carrossel; nesses dias só stories (respeitando a regra de analisar os posts antes de fazer stories). Layout: `laura-receitas/layout-v2/` (foto cheia, serifa, caixa creme, pílula CLICA AQUI); capa de reel no mesmo padrão (`laura-receitas/capas/`).
