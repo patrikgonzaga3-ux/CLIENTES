@@ -66,7 +66,9 @@ def slide(foto,titulo,txt,n,total,focus=0.5):
     im=grad(fit(Image.open(foto),1080,1350,focus),top=0,bottom=190,h_bot=0.55)
     shadow_text(im,(70,70),f'{n:02d}/{total:02d}',ImageFont.truetype(INTER,30),sh=170)
     d=ImageDraw.Draw(im); f=serif(76,500); y=1350-70-len(wrap(d,txt,serif(38,500),900))*50-90
-    shadow_text(im,(70,y),titulo,f); y+=104
+    sz=76
+    while ImageDraw.Draw(im).textlength(titulo,font=serif(sz,500))>940: sz-=3
+    shadow_text(im,(70,y),titulo,serif(sz,500)); y+=104
     f2=serif(38,500)
     for l in wrap(d,txt,f2,920): shadow_text(im,(72,y),l,f2); y+=50
     return im
