@@ -106,3 +106,6 @@ Não agendar stories futuros de antemão. Espere os posts saírem, analise o que
 
 ## Carrossel só de vídeo programado (Patrik, 30/12)
 Carrossel só existe como companheiro de um vídeo (reel) que já está programado: o carrossel é da mesma receita do vídeo. Sem vídeo programado, sem carrossel; nesses dias só stories (respeitando a regra de analisar os posts antes de fazer stories). Layout: `laura-receitas/layout-v2/` (foto cheia, serifa, caixa creme, pílula CLICA AQUI); capa de reel no mesmo padrão (`laura-receitas/capas/`).
+
+## Legenda por rede: "Comenta RECEITA" só no Instagram (Patrik, 01/01)
+A automação de comentário/Direct só existe no Instagram. `youtube_description`, `tiktok_title` e `facebook_description` vão SEM a linha "Comenta RECEITA que eu te mando as medidas no Direct", só com o link do app (teamlaurarosa.com.br/receitas-que-secam). Só `instagram_description` leva a linha. Shorts e TikToks já postados com a linha ficam como estão, a menos que o Patrik peça para editar (`POST /api/uploadposts/posts/edit`).
